@@ -10,6 +10,8 @@ enum Element {
 
 @export
 var element: Element
+@export
+var strength: int = 2
 
 @export_group("Combat")
 @export

@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://3hhlx6syn6s7"]
 
-[ext_resource type="Script" uid="uid://bpyuyflyjcrnd" path="res://scripts/objects/torch.gd" id="1_i3qqe"]
+[ext_resource type="Script" uid="uid://bpyuyflyjcrnd" path="res://scripts/objects/taco_bell.gd" id="1_unppn"]
 [ext_resource type="Texture2D" uid="uid://d2yk84oex3edv" path="res://debug/images-4.png" id="2_f3qhp"]
 [ext_resource type="AudioStream" uid="uid://b0nbysd85i8ho" path="res://debug/bong.mp3" id="3_u1my3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0p48w"]
 size = Vector2(16, 32)
 
-[node name="Torch" type="Area2D" unique_id=288519880 node_paths=PackedStringArray("audio")]
+[node name="TacoBell" type="Area2D" unique_id=288519880 node_paths=PackedStringArray("audio")]
 monitorable = false
-script = ExtResource("1_i3qqe")
+script = ExtResource("1_unppn")
 audio = NodePath("AudioStreamPlayer")
 _reaction_mask = 5
 

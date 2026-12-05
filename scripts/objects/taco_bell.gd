@@ -1,4 +1,4 @@
-class_name Torch
+class_name TacoBell
 extends SpellReactor
 
 @export

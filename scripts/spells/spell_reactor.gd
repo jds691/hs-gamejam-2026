@@ -32,12 +32,12 @@ func _handle_body(body: Node2D) -> void:
 		return
 		
 	# Element isn't a part of this objects reactions
-	if not _is_valid_reaction(element_instance.element):
+	if not _is_valid_reaction(element_instance.get_primary_element()):
 		return
 		
 	# TODO: Handle base reactions e.g. tsunami
 	
-	element_did_react.emit(element_instance.element, element_instance.strength, element_instance)
+	element_did_react.emit(element_instance.get_primary_element(), element_instance.strength, element_instance)
 		
 func _is_valid_reaction(element: Spell.Element) -> bool:
 	var element_is_in_mask = _reaction_mask & element

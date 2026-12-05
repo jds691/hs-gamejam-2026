@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="1_mdir4"]
 [ext_resource type="Texture2D" uid="uid://duxttjwy8cqje" path="res://debug/uv.png" id="1_p8qts"]
 [ext_resource type="Resource" uid="uid://buq3amp7j0ql5" path="res://spells/fire.tres" id="3_10spk"]
-[ext_resource type="PackedScene" uid="uid://3hhlx6syn6s7" path="res://objects/torch.tscn" id="4_ge8bb"]
+[ext_resource type="PackedScene" uid="uid://3hhlx6syn6s7" path="res://objects/taco_bell.tscn" id="4_ge8bb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_10spk"]
 texture = ExtResource("1_p8qts")

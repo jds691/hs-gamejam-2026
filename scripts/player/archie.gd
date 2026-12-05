@@ -64,8 +64,11 @@ func _process(delta: float) -> void:
 		for xOffset in range(_temp_spell.range.y):
 			for yId in yIDs:
 				var remnant = remnant_prefab.instantiate()
-				get_tree().current_scene.add_child(remnant)
 				
+				get_tree().current_scene.add_child(remnant)
+				remnant.element = _temp_spell.element
+				remnant.spawn_reason = ElementInstance.SpawnReason.PLAYER
+				remnant.strength = Vector2i(_last_non_zero_direction.x * _temp_spell.strength, 0)
 				var coord = offsetCell
 				coord.x = offsetCell.x + (xOffset * _last_non_zero_direction.x)
 				coord.y = yId
@@ -89,8 +92,7 @@ func _process(delta: float) -> void:
 				var remnant = remnant_prefab.instantiate()
 				remnant.element = _temp_spell.element
 				remnant.spawn_reason = ElementInstance.SpawnReason.PLAYER
-				# TODO: Fix
-				remnant.strength = Vector2i.ZERO
+				remnant.strength = Vector2i(0, _last_non_zero_direction.y * _temp_spell.strength)
 				get_tree().current_scene.add_child(remnant)
 				
 				var coord = offsetCell

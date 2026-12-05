@@ -10,7 +10,7 @@ size = Vector2(16, 16)
 
 [node name="WaterRemnant" type="Area2D" unique_id=1563310300 groups=["remnant"]]
 script = ExtResource("1_obbw5")
-element = 2
+_element_mask = 2
 metadata/_custom_type_script = "uid://irfbclmve1ty"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=910770239]
