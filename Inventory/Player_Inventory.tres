@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Inventory" format=3 uid="uid://blju2i6fgntb3"]
+
+[ext_resource type="Script" uid="uid://i13h8ttqgcd7" path="res://Inventory/Inventory_Item.gd" id="1_3fm6g"]
+[ext_resource type="Resource" uid="uid://c7cadprvxkwcs" path="res://Inventory/Items/Map.tres" id="2_0lmih"]
+[ext_resource type="Script" uid="uid://c2abmwt3o0q2p" path="res://Inventory.gd" id="3_c58ui"]
+
+[resource]
+script = ExtResource("3_c58ui")
+items = Array[ExtResource("1_3fm6g")]([ExtResource("2_0lmih"), null, null, null])
+metadata/_custom_type_script = "uid://c2abmwt3o0q2p"

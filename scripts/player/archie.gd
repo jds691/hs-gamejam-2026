@@ -5,6 +5,8 @@ var _direction: Vector2
 var _last_non_zero_direction: Vector2
 @export
 var speed: float
+@export
+var Inv: Inventory 
 
 @export
 var _temp_spell: Spell

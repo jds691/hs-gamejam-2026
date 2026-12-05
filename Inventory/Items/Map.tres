@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://c7cadprvxkwcs"]
+
+[ext_resource type="Script" uid="uid://i13h8ttqgcd7" path="res://Inventory/Inventory_Item.gd" id="1_jjfxh"]
+[ext_resource type="Texture2D" uid="uid://bpnla435o37so" path="res://Spare_Sprites/Sprite-0002.png" id="2_r4w21"]
+
+[resource]
+script = ExtResource("1_jjfxh")
+name = "Map"
+texture = ExtResource("2_r4w21")
+metadata/_custom_type_script = "uid://i13h8ttqgcd7"

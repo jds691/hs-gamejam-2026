@@ -1,0 +1,73 @@
+[gd_scene format=4 uid="uid://fe0fjx2xu6u4"]
+
+[ext_resource type="Texture2D" uid="uid://bvctwaokf1m8k" path="res://Tiles/Water.png" id="1_0e48y"]
+[ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="2_epypp"]
+[ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/Player_Inventory.tres" id="3_0hol4"]
+[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="4_q6r6c"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0hol4"]
+texture = ExtResource("1_0e48y")
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:0/0/terrains_peering_bit/right_side = 0
+0:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0/terrains_peering_bit/left_side = 0
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0/terrains_peering_bit/right_side = 0
+2:0/0/terrains_peering_bit/left_side = 0
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0/terrains_peering_bit/right_side = 0
+0:1/0/terrains_peering_bit/top_side = 0
+1:1/0 = 0
+1:1/0/terrain_set = 0
+1:1/0/terrain = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0/terrains_peering_bit/left_side = 0
+1:1/0/terrains_peering_bit/top_side = 0
+2:1/0 = 0
+2:1/0/terrain_set = 0
+2:1/0/terrain = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0/terrains_peering_bit/bottom_side = 0
+2:1/0/terrains_peering_bit/top_side = 0
+
+[sub_resource type="TileSet" id="TileSet_fpww7"]
+physics_layer_0/collision_layer = 1
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Terrain 0"
+terrain_set_0/terrain_0/color = Color(1, 0.2479181, 0.6723893, 1)
+custom_data_layer_0/name = "Tile_Speed"
+custom_data_layer_0/type = 3
+custom_data_layer_1/name = "Tile_Activate"
+custom_data_layer_1/type = 1
+sources/1 = SubResource("TileSetAtlasSource_0hol4")
+
+[node name="Node2D" type="Node2D" unique_id=95534159]
+position = Vector2(107, 31)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2126471803]
+position = Vector2(-43, -15)
+tile_map_data = PackedByteArray("AAD9////AQACAAAAAAD+////AQACAAAAAAD/////AQACAAAAAAAAAP//AQACAAAAAAD8////AQAAAAAAAAD8/wAAAQACAAEAAAD8/wEAAQACAAEAAAD8/wIAAQACAAEAAAD8/wMAAQACAAEAAAD8/wQAAQACAAEAAAD8/wUAAQACAAEAAAD8/wYAAQACAAEAAAD8/wcAAQACAAEAAAD8/wgAAQACAAEAAAD8/wkAAQACAAEAAAD8/woAAQAAAAEAAAD9/woAAQACAAAAAAD+/woAAQACAAAAAAD//woAAQACAAAAAAAAAAoAAQACAAAAAAABAAoAAQACAAAAAAACAAoAAQACAAAAAAADAAoAAQACAAAAAAAEAAoAAQACAAAAAAAFAAoAAQACAAAAAAAGAAoAAQACAAAAAAAHAAoAAQACAAAAAAAIAAoAAQACAAAAAAAJAAoAAQACAAAAAAAKAAoAAQACAAAAAAALAAoAAQACAAAAAAAMAAoAAQACAAAAAAANAAoAAQACAAAAAAAOAAoAAQACAAAAAAAPAAoAAQACAAAAAAAQAAoAAQACAAAAAAARAAoAAQABAAEAAAARAAkAAQACAAEAAAARAAgAAQACAAEAAAARAAcAAQACAAEAAAARAAYAAQACAAEAAAARAAUAAQACAAEAAAARAAQAAQACAAEAAAARAAMAAQACAAEAAAARAAIAAQACAAEAAAARAAEAAQACAAEAAAARAAAAAQACAAEAAAARAP//AQABAAAAAAAQAP//AQACAAAAAAAPAP//AQACAAAAAAAOAP//AQACAAAAAAANAP//AQACAAAAAAAMAP//AQACAAAAAAALAP//AQACAAAAAAAKAP//AQACAAAAAAAJAP//AQACAAAAAAAIAP//AQACAAAAAAAHAP//AQACAAAAAAAGAP//AQACAAAAAAAFAP//AQACAAAAAAAEAP//AQACAAAAAAADAP//AQACAAAAAAACAP//AQACAAAAAAABAP//AQACAAAAAAADAAMAAQACAAEAAAAEAAIAAQACAAEAAAA=")
+tile_set = SubResource("TileSet_fpww7")
+
+[node name="Archie" parent="." unique_id=2025590803 instance=ExtResource("2_epypp")]
+position = Vector2(-19, 16)
+speed = 20.0
+Inv = ExtResource("3_0hol4")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1113053960]
+
+[node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("4_q6r6c")]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dpj31klxnbgph"]
+
+[ext_resource type="Script" uid="uid://cud14lkefvkvo" path="res://Inventory/inventory_ui.gd" id="1_se627"]
+
+[node name="Inventory_UI" type="Control" unique_id=580366718]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_right = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_se627")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=276857315]
+layout_mode = 0
+offset_left = 558.0
+offset_top = 305.0
+offset_right = 628.0
+offset_bottom = 374.0
