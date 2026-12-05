@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Spell" format=3 uid="uid://x3xspffs3471"]
+
+[ext_resource type="Script" uid="uid://cnvna0t05mpgj" path="res://scripts/spells/spell.gd" id="1_nftg2"]
+
+[resource]
+script = ExtResource("1_nftg2")
+element = 2
+cooldown = 20.0
+damage = 2.0
+range = Vector2i(1, 1)
+metadata/_custom_type_script = "uid://cnvna0t05mpgj"
