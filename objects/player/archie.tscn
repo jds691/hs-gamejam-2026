@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://1acwuh53bnlh"]
+
+[ext_resource type="Script" uid="uid://dtxniedltvpxx" path="res://scripts/player/archie.gd" id="1_po472"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8uocv"]
+size = Vector2(16, 16)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_8uocv"]
+size = Vector2(16, 16)
+
+[node name="Archie" type="CharacterBody2D" unique_id=2025590803]
+script = ExtResource("1_po472")
+speed = 2000.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1414642838]
+shape = SubResource("RectangleShape2D_8uocv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1074723042]
+texture = SubResource("PlaceholderTexture2D_8uocv")
