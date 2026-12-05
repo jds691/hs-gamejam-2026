@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c46rqv7k1fisb"]
 
-[ext_resource type="Script" uid="uid://irfbclmve1ty" path="res://scripts/spells/element_inst.gd" id="1_obbw5"]
+[ext_resource type="Script" uid="uid://djo6oxbp3p0g3" path="res://scripts/spells/water_remnant.gd" id="1_obbw5"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0p48w"]
 size = Vector2(16, 16)
@@ -11,6 +11,7 @@ size = Vector2(16, 16)
 [node name="WaterRemnant" type="Area2D" unique_id=1563310300 groups=["remnant"]]
 script = ExtResource("1_obbw5")
 _element_mask = 2
+_reaction_mask = 13
 metadata/_custom_type_script = "uid://irfbclmve1ty"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=910770239]

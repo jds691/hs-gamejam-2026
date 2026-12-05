@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d10lygop2rmvu"]
 
-[ext_resource type="Script" uid="uid://irfbclmve1ty" path="res://scripts/spells/element_inst.gd" id="1_e2qav"]
+[ext_resource type="Script" uid="uid://c076ystgl81x5" path="res://scripts/spells/fire_remnant.gd" id="1_e2qav"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0p48w"]
 size = Vector2(16, 16)
@@ -11,6 +11,7 @@ size = Vector2(16, 16)
 [node name="FireRemnant" type="Area2D" unique_id=1563310300 groups=["remnant"]]
 script = ExtResource("1_e2qav")
 _element_mask = 1
+_reaction_mask = 2
 metadata/_custom_type_script = "uid://irfbclmve1ty"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=910770239]
@@ -23,6 +24,5 @@ shape = SubResource("RectangleShape2D_0p48w")
 [node name="Timer" type="Timer" parent="." unique_id=210186430]
 wait_time = 5.0
 one_shot = true
-autostart = true
 
 [connection signal="timeout" from="Timer" to="." method="_die"]

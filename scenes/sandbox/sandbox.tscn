@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://duxttjwy8cqje" path="res://debug/uv.png" id="1_p8qts"]
 [ext_resource type="Resource" uid="uid://buq3amp7j0ql5" path="res://spells/fire.tres" id="3_10spk"]
 [ext_resource type="PackedScene" uid="uid://3hhlx6syn6s7" path="res://objects/taco_bell.tscn" id="4_ge8bb"]
+[ext_resource type="PackedScene" uid="uid://d10lygop2rmvu" path="res://objects/spells/fire_remnant.tscn" id="5_nh68t"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_10spk"]
 texture = ExtResource("1_p8qts")
@@ -754,3 +755,6 @@ position = Vector2(40, -16)
 _temp_spell = ExtResource("3_10spk")
 
 [node name="Camera2D" type="Camera2D" parent="Archie" unique_id=176300886]
+
+[node name="FireRemnant" parent="." unique_id=1563310300 instance=ExtResource("5_nh68t")]
+position = Vector2(16, -16)

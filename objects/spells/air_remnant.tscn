@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://j3j3gnfmlykp"]
 
-[ext_resource type="Script" uid="uid://irfbclmve1ty" path="res://scripts/spells/element_inst.gd" id="1_vbb4w"]
+[ext_resource type="Script" uid="uid://ityc32bjf2js" path="res://scripts/spells/air_remnant.gd" id="1_vbb4w"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0p48w"]
 size = Vector2(16, 16)

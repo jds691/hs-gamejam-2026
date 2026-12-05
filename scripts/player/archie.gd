@@ -1,6 +1,8 @@
 class_name Archie  
 extends CharacterBody2D
 
+# TODO: Spell "remnant" creation does not respect collision or walls
+
 var _direction: Vector2 
 var _last_non_zero_direction: Vector2
 @export
@@ -8,6 +10,8 @@ var speed: float
 @export
 var Inv: Inventory 
 
+# TODO: Make this possible to cycle between the full list
+# of Spell resources
 @export
 var _temp_spell: Spell
 @export_category("Spell Remnants")
@@ -66,7 +70,6 @@ func _process(delta: float) -> void:
 				var remnant = remnant_prefab.instantiate()
 				
 				get_tree().current_scene.add_child(remnant)
-				remnant.element = _temp_spell.element
 				remnant.spawn_reason = ElementInstance.SpawnReason.PLAYER
 				remnant.strength = Vector2i(_last_non_zero_direction.x * _temp_spell.strength, 0)
 				var coord = offsetCell
@@ -90,7 +93,6 @@ func _process(delta: float) -> void:
 		for yOffset in range(_temp_spell.range.y):
 			for xId in xIDs:
 				var remnant = remnant_prefab.instantiate()
-				remnant.element = _temp_spell.element
 				remnant.spawn_reason = ElementInstance.SpawnReason.PLAYER
 				remnant.strength = Vector2i(0, _last_non_zero_direction.y * _temp_spell.strength)
 				get_tree().current_scene.add_child(remnant)
