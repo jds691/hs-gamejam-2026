@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://br2fs6g1sp73u"]
+
+[ext_resource type="Script" uid="uid://biw1ov5u68qkk" path="res://scripts/objects/rock_toggle.gd" id="1_gxtxb"]
+[ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="2_kwgq7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kwgq7"]
+size = Vector2(16, 16)
+
+[node name="RockToggle" type="Area2D" unique_id=2073964951 node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_gxtxb")
+sprite = NodePath("Sprite2D")
+modulation = Color(0, 1, 0, 1)
+_reaction_mask = 8
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=303559150]
+texture_filter = 1
+texture = ExtResource("2_kwgq7")
+region_enabled = true
+region_rect = Rect2(335.878, 223.93622, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=52846979]
+shape = SubResource("RectangleShape2D_kwgq7")

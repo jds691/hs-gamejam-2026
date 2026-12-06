@@ -40,16 +40,16 @@ func _NewRoom() -> void:
 func _enter_tree() -> void:
 	Room.current = self
 	
-#func _ready() -> void:
-	#match _enter_direction:
-		#EntryDirection.UP:
-			#_archie.position = _entry_points[EntryDirection.DOWN].position if _entry_points.has(EntryDirection.DOWN) else position
-		#EntryDirection.DOWN:
-			#_archie.position = _entry_points[EntryDirection.UP].position if _entry_points.has(EntryDirection.UP) else position
-		#EntryDirection.LEFT:
-			#_archie.position = _entry_points[EntryDirection.RIGHT].position if _entry_points.has(EntryDirection.RIGHT) else position
-		#EntryDirection.RIGHT:
-			#_archie.position = _entry_points[EntryDirection.LEFT].position if _entry_points.has(EntryDirection.LEFT) else position
+func _ready() -> void:
+	match _enter_direction:
+		EntryDirection.UP:
+			_archie.position = _entry_points[EntryDirection.DOWN].position if _entry_points.has(EntryDirection.DOWN) else position
+		EntryDirection.DOWN:
+			_archie.position = _entry_points[EntryDirection.UP].position if _entry_points.has(EntryDirection.UP) else position
+		EntryDirection.LEFT:
+			_archie.position = _entry_points[EntryDirection.RIGHT].position if _entry_points.has(EntryDirection.RIGHT) else position
+		EntryDirection.RIGHT:
+			_archie.position = _entry_points[EntryDirection.LEFT].position if _entry_points.has(EntryDirection.LEFT) else position
 
 func get_tile_layer(name: StringName) -> TileMapLayer:
 	return _tile_layers.get(name)
