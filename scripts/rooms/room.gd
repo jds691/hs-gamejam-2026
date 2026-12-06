@@ -16,6 +16,7 @@ var _entry_points: Dictionary[EntryDirection, Node2D]
 var _archie: Archie
 var _elemental_remnants: Dictionary[int, Resource]
 var _reactions: Dictionary[ElementReaction, Resource]
+var NewRoom = 1
 
 func _init() -> void:
 	_elemental_remnants = {
@@ -23,25 +24,32 @@ func _init() -> void:
 		Spell.Element.WATER: load('res://objects/spells/water_remnant.tscn'),
 		Spell.Element.AIR: load('res://objects/spells/air_remnant.tscn'),
 		Spell.Element.EARTH: load('res://objects/spells/earth_remnant.tscn')
+		
 	}
+	var NewRoom = 1
 	
 	_reactions = {
 		ElementReaction.MUD: load('res://objects/spells/mixes/mud.tscn')
 	}
 
+func _NewRoom() -> void:
+	if NewRoom == 1:
+		get_tree().reload_current_scene()
+		NewRoom = 0
+
 func _enter_tree() -> void:
 	Room.current = self
 	
-func _ready() -> void:
-	match _enter_direction:
-		EntryDirection.UP:
-			_archie.position = _entry_points[EntryDirection.DOWN].position if _entry_points.has(EntryDirection.DOWN) else position
-		EntryDirection.DOWN:
-			_archie.position = _entry_points[EntryDirection.UP].position if _entry_points.has(EntryDirection.UP) else position
-		EntryDirection.LEFT:
-			_archie.position = _entry_points[EntryDirection.RIGHT].position if _entry_points.has(EntryDirection.RIGHT) else position
-		EntryDirection.RIGHT:
-			_archie.position = _entry_points[EntryDirection.LEFT].position if _entry_points.has(EntryDirection.LEFT) else position
+#func _ready() -> void:
+	#match _enter_direction:
+		#EntryDirection.UP:
+			#_archie.position = _entry_points[EntryDirection.DOWN].position if _entry_points.has(EntryDirection.DOWN) else position
+		#EntryDirection.DOWN:
+			#_archie.position = _entry_points[EntryDirection.UP].position if _entry_points.has(EntryDirection.UP) else position
+		#EntryDirection.LEFT:
+			#_archie.position = _entry_points[EntryDirection.RIGHT].position if _entry_points.has(EntryDirection.RIGHT) else position
+		#EntryDirection.RIGHT:
+			#_archie.position = _entry_points[EntryDirection.LEFT].position if _entry_points.has(EntryDirection.LEFT) else position
 
 func get_tile_layer(name: StringName) -> TileMapLayer:
 	return _tile_layers.get(name)

@@ -209,7 +209,3 @@ Inv = ExtResource("6_4ss6k")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1113053960]
 
 [node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("7_83skf")]
-offset_left = 1.0
-offset_top = 2.0
-offset_right = 1.0
-offset_bottom = 2.0
