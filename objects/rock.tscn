@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bu565tluf2666"]
+
+[ext_resource type="Script" uid="uid://c5n4wsdxotfwk" path="res://scripts/spells/earth_remnant.gd" id="1_dh84n"]
+[ext_resource type="Texture2D" uid="uid://bs6x2a35iwaip" path="res://sprites/brick.png" id="2_dh84n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dh84n"]
+size = Vector2(12, 14)
+
+[node name="Rock" type="Area2D" unique_id=1171918141]
+texture_filter = 1
+script = ExtResource("1_dh84n")
+_element_mask = 8
+_reaction_mask = 4
+metadata/_custom_type_script = "uid://c5n4wsdxotfwk"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1309838884]
+texture = ExtResource("2_dh84n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1064336859]
+shape = SubResource("RectangleShape2D_dh84n")

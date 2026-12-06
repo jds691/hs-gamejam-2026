@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="1_mdir4"]
 [ext_resource type="Script" uid="uid://blxjiise8l674" path="res://scripts/rooms/room.gd" id="1_nh68t"]
 [ext_resource type="Texture2D" uid="uid://duxttjwy8cqje" path="res://debug/uv.png" id="1_p8qts"]
-[ext_resource type="PackedScene" uid="uid://cpbncvf5sxhcj" path="res://objects/torch.tscn" id="4_ge8bb"]
+[ext_resource type="PackedScene" uid="uid://bu565tluf2666" path="res://objects/rock.tscn" id="4_ge8bb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_10spk"]
 texture = ExtResource("1_p8qts")
@@ -752,10 +752,10 @@ metadata/_custom_type_script = "uid://blxjiise8l674"
 tile_map_data = PackedByteArray("AAD9//7/AAAAAAAAAAD+//7/AAABAAAAAAD///7/AAACAAAAAAAAAP7/AAADAAAAAAABAP7/AAAEAAAAAAACAP7/AAAFAAAAAAADAP7/AAAGAAAAAAADAP//AAAGAAEAAAACAP//AAAFAAEAAAABAP//AAAEAAEAAAAAAP//AAADAAEAAAD/////AAACAAEAAAD+////AAABAAEAAAD9////AAAAAAEAAAA=")
 tile_set = SubResource("TileSet_0p48w")
 
-[node name="Torch" parent="." unique_id=932576229 instance=ExtResource("4_ge8bb")]
-position = Vector2(24, -16)
-
 [node name="Archie" parent="." unique_id=2025590803 instance=ExtResource("1_mdir4")]
 speed = 250.0
 
 [node name="Camera2D" type="Camera2D" parent="Archie" unique_id=176300886]
+
+[node name="Rock" parent="." unique_id=1171918141 instance=ExtResource("4_ge8bb")]
+position = Vector2(40, -8)

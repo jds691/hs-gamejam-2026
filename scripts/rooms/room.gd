@@ -23,7 +23,7 @@ func _init() -> void:
 		Spell.Element.FIRE: load('res://objects/spells/fire_remnant.tscn'),
 		Spell.Element.WATER: load('res://objects/spells/water_remnant.tscn'),
 		Spell.Element.AIR: load('res://objects/spells/air_remnant.tscn'),
-		Spell.Element.EARTH: load('res://objects/spells/earth_remnant.tscn')
+		Spell.Element.EARTH: load('res://objects/rock.tscn')
 		
 	}
 	var NewRoom = 1

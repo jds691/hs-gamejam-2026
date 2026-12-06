@@ -194,7 +194,7 @@ sources/4 = SubResource("TileSetAtlasSource_b585f")
 sources/5 = SubResource("TileSetAtlasSource_fyrde")
 
 [node name="Node2D" type="Node2D" unique_id=1240760109]
-position = Vector2(107, 31)
+texture_filter = 1
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=5873374]
 position = Vector2(6, 18)

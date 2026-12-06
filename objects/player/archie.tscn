@@ -19,7 +19,7 @@ _spells = Array[ExtResource("2_db2ey")]([ExtResource("3_mx2w5"), ExtResource("4_
 _fire_remnant = "uid://d10lygop2rmvu"
 _water_remnant = "uid://c46rqv7k1fisb"
 _air_remnant = "uid://j3j3gnfmlykp"
-_earth_remnant = "uid://o0xkvba7e5dt"
+_earth_remnant = "uid://bu565tluf2666"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1414642838]
 shape = SubResource("RectangleShape2D_8uocv")
