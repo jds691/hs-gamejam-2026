@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dh84n"]
 size = Vector2(12, 14)
 
-[node name="Rock" type="Area2D" unique_id=1171918141]
+[node name="Rock" type="Area2D" unique_id=1171918141 groups=["remnant"]]
 texture_filter = 1
 script = ExtResource("1_dh84n")
 _element_mask = 8
