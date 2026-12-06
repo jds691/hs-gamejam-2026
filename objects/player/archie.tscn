@@ -6,11 +6,9 @@
 [ext_resource type="Resource" uid="uid://x3xspffs3471" path="res://spells/water.tres" id="4_pgemh"]
 [ext_resource type="Resource" uid="uid://5e4c7p1gv7aa" path="res://spells/air.tres" id="5_2hyph"]
 [ext_resource type="Resource" uid="uid://c3emnk7bbslrc" path="res://spells/earth.tres" id="6_8uc5o"]
+[ext_resource type="Texture2D" uid="uid://d1dgcnh1xulqd" path="res://sprites/archie.png" id="7_mx2w5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8uocv"]
-size = Vector2(16, 16)
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_8uocv"]
 size = Vector2(16, 16)
 
 [node name="Archie" type="CharacterBody2D" unique_id=2025590803]
@@ -27,4 +25,5 @@ _earth_remnant = "uid://o0xkvba7e5dt"
 shape = SubResource("RectangleShape2D_8uocv")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1074723042]
-texture = SubResource("PlaceholderTexture2D_8uocv")
+texture_filter = 1
+texture = ExtResource("7_mx2w5")
