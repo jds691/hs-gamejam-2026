@@ -1,22 +1,20 @@
 [gd_scene format=3 uid="uid://d10lygop2rmvu"]
 
 [ext_resource type="Script" uid="uid://c076ystgl81x5" path="res://scripts/spells/fire_remnant.gd" id="1_e2qav"]
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0p48w"]
-size = Vector2(16, 16)
+[ext_resource type="Texture2D" uid="uid://bm8aosng6706d" path="res://sprites/Fire_Obstecle.png" id="2_0l1pw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0p48w"]
 size = Vector2(16, 16)
 
 [node name="FireRemnant" type="Area2D" unique_id=1563310300 groups=["remnant"]]
+texture_filter = 1
 script = ExtResource("1_e2qav")
 _element_mask = 1
 _reaction_mask = 2
 metadata/_custom_type_script = "uid://irfbclmve1ty"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=910770239]
-modulate = Color(1, 0, 0, 1)
-texture = SubResource("PlaceholderTexture2D_0p48w")
+texture = ExtResource("2_0l1pw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=598552805]
 shape = SubResource("RectangleShape2D_0p48w")

@@ -1,21 +1,19 @@
 [gd_scene format=3 uid="uid://j3j3gnfmlykp"]
 
 [ext_resource type="Script" uid="uid://ityc32bjf2js" path="res://scripts/spells/air_remnant.gd" id="1_vbb4w"]
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0p48w"]
-size = Vector2(16, 16)
+[ext_resource type="Texture2D" uid="uid://oru6gwjn7loq" path="res://sprites/wind.png" id="2_2kkef"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0p48w"]
 size = Vector2(16, 16)
 
 [node name="AirRemnant" type="Area2D" unique_id=1563310300 groups=["remnant"]]
+texture_filter = 1
 script = ExtResource("1_vbb4w")
 _element_mask = 4
 metadata/_custom_type_script = "uid://irfbclmve1ty"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=910770239]
-modulate = Color(1, 1, 1, 0.3254902)
-texture = SubResource("PlaceholderTexture2D_0p48w")
+texture = ExtResource("2_2kkef")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=598552805]
 shape = SubResource("RectangleShape2D_0p48w")
