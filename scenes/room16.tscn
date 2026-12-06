@@ -193,7 +193,6 @@ sources/4 = SubResource("TileSetAtlasSource_b585f")
 sources/5 = SubResource("TileSetAtlasSource_fyrde")
 
 [node name="Node2D" type="Node2D" unique_id=377688702]
-position = Vector2(107, 31)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=5873374]
 position = Vector2(6, 18)
@@ -208,6 +207,7 @@ Inv = ExtResource("3_nlwsp")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=725782267]
 
 [node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("4_83vt1")]
-offset_top = 6.0
-offset_right = -188.0
-offset_bottom = -19.0
+offset_left = -170.0
+offset_top = 30.0
+offset_right = -357.0
+offset_bottom = 5.0
