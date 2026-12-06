@@ -225,51 +225,7 @@ visible = false
 offset_left = 1.0
 offset_top = 1.0
 offset_right = 1.0
-<<<<<<< Updated upstream
 offset_bottom = 2.0
 
 [node name="Spawn" type="Node2D" parent="." unique_id=2106816587]
 position = Vector2(103, 178)
-=======
-offset_bottom = 1.0
-
-[node name="SceneChange" type="Area2D" parent="." unique_id=1503737852]
-script = ExtResource("8_bc387")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChange" unique_id=738530081]
-position = Vector2(94, 1)
-shape = SubResource("RectangleShape2D_i1w2g")
-
-[node name="SceneChange2" type="Area2D" parent="." unique_id=2030126655]
-script = ExtResource("8_bc387")
-_entry_direction = 3
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChange2" unique_id=510700240]
-position = Vector2(276, 186)
-shape = SubResource("RectangleShape2D_i1w2g")
-
-[node name="SceneChange3" type="Area2D" parent="." unique_id=1712043287]
-script = ExtResource("8_bc387")
-_entry_direction = 1
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChange3" unique_id=90664477]
-position = Vector2(94, 354)
-shape = SubResource("RectangleShape2D_i1w2g")
-
-[node name="SceneChange4" type="Area2D" parent="." unique_id=649537691]
-script = ExtResource("8_bc387")
-_entry_direction = 2
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChange4" unique_id=448780084]
-position = Vector2(-72, 186)
-shape = SubResource("RectangleShape2D_i1w2g")
-
-[connection signal="body_entered" from="SceneChange" to="SceneChange" method="_on_body_entered"]
-[connection signal="body_exited" from="SceneChange" to="SceneChange" method="_on_body_exited"]
-[connection signal="body_entered" from="SceneChange2" to="SceneChange2" method="_on_body_entered"]
-[connection signal="body_exited" from="SceneChange2" to="SceneChange2" method="_on_body_exited"]
-[connection signal="body_entered" from="SceneChange3" to="SceneChange3" method="_on_body_entered"]
-[connection signal="body_exited" from="SceneChange3" to="SceneChange3" method="_on_body_exited"]
-[connection signal="body_entered" from="SceneChange4" to="SceneChange4" method="_on_body_entered"]
-[connection signal="body_exited" from="SceneChange4" to="SceneChange4" method="_on_body_exited"]
->>>>>>> Stashed changes
