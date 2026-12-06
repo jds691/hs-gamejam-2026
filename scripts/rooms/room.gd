@@ -4,9 +4,16 @@ extends Node2D
 static var current: Room
 
 enum ElementReaction {MUD}
+enum EntryDirection {UP,DOWN,LEFT,RIGHT}
+
+static var _enter_direction: EntryDirection = EntryDirection.DOWN
 
 @export
 var _tile_layers: Dictionary[StringName, TileMapLayer]
+@export
+var _entry_points: Dictionary[EntryDirection, Node2D]
+@export
+var _archie: Archie
 var _elemental_remnants: Dictionary[int, Resource]
 var _reactions: Dictionary[ElementReaction, Resource]
 
@@ -24,6 +31,17 @@ func _init() -> void:
 
 func _enter_tree() -> void:
 	Room.current = self
+	
+func _ready() -> void:
+	match _enter_direction:
+		EntryDirection.UP:
+			_archie.position = _entry_points[EntryDirection.DOWN].position if _entry_points.has(EntryDirection.DOWN) else position
+		EntryDirection.DOWN:
+			_archie.position = _entry_points[EntryDirection.UP].position if _entry_points.has(EntryDirection.UP) else position
+		EntryDirection.LEFT:
+			_archie.position = _entry_points[EntryDirection.RIGHT].position if _entry_points.has(EntryDirection.RIGHT) else position
+		EntryDirection.RIGHT:
+			_archie.position = _entry_points[EntryDirection.LEFT].position if _entry_points.has(EntryDirection.LEFT) else position
 
 func get_tile_layer(name: StringName) -> TileMapLayer:
 	return _tile_layers.get(name)
