@@ -2,16 +2,16 @@ extends Area2D
 
 @export
 var _entry_direction: Room.EntryDirection
+@export_file("*.tscn")
+var _target_scene: String
 
 var entered = false
 
 var CurrentScene = ""
 
 func _on_body_entered(body: PhysicsBody2D):
-	entered = true
-
-func _on_body_exited(body):
-	entered = false
+	Room.current._enter_direction = _entry_direction
+	get_tree().change_scene_to_file(_target_scene)
 
 func _process(delta):
 	if entered == true:

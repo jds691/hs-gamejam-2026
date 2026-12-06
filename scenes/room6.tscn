@@ -241,4 +241,5 @@ position = Vector2(93, 153)
 position = Vector2(-2, 337)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=581478787]
-position = Vector2(46, 238)
+position = Vector2(46, 250)
+zoom = Vector2(1.5, 1.5)
