@@ -3,17 +3,18 @@ extends CharacterBody2D
 
 # TODO: Spell "remnant" creation does not respect collision or walls
 
+signal active_spell_changed
+
 var _direction: Vector2 
 var _last_non_zero_direction: Vector2
 @export
 var speed: float
 @export
-var Inv: Inventory 
+var Inv: Inventory
 
-# TODO: Make this possible to cycle between the full list
-# of Spell resources
 @export
-var _temp_spell: Spell
+var _spells: Array[Spell]
+var _current_spell_index: int = 0
 @export_category("Spell Remnants")
 @export_file("*.tscn")
 var _fire_remnant: String
@@ -31,6 +32,21 @@ func _input(event: InputEvent) -> void:
 	if _direction.x != 0 or _direction.y != 0:
 		_last_non_zero_direction = _direction
 		
+	if Input.is_action_just_pressed(&'player_cycle_spell_left'):
+		if _current_spell_index == 0:
+			_current_spell_index = _spells.size() - 1 
+		else:
+			_current_spell_index -= 1
+		
+		print('Current spell element is: %s' % _spells[_current_spell_index].element)
+	elif Input.is_action_just_pressed(&'player_cycle_spell_right'):
+		if _current_spell_index == _spells.size() - 1:
+			_current_spell_index = 0
+		else:
+			_current_spell_index += 1
+		
+		print('Current spell element is: %s' % _spells[_current_spell_index].element)
+		
 func _process(delta: float) -> void:
 	if not Input.is_action_just_pressed(&'ui_accept'):
 		return
@@ -44,7 +60,7 @@ func _process(delta: float) -> void:
 	offsetCell.y += round(_last_non_zero_direction.y)
 	print("Offset: %s" % offsetCell)
 	var remnant_prefab: Resource
-	match _temp_spell.element:
+	match _spells[_current_spell_index].element:
 		Spell.Element.FIRE:
 			remnant_prefab = load(_fire_remnant)
 		Spell.Element.WATER:
@@ -56,22 +72,22 @@ func _process(delta: float) -> void:
 	
 	if _last_non_zero_direction.x != 0:
 		var yIDs: Array[int] = []
-		if _temp_spell.range.x % 2 == 0:
+		if _spells[_current_spell_index].range.x % 2 == 0:
 			yIDs = [offsetCell.y, offsetCell.y + 1]
 		else:
-			var maxY = (abs(_temp_spell.range.x) - 1) / 2
+			var maxY = (abs(_spells[_current_spell_index].range.x) - 1) / 2
 			yIDs.append(offsetCell.y)
 			for i in range(maxY):
 				yIDs.append(offsetCell.y + i + 1)
 				yIDs.append(offsetCell.y - i - 1)
 				
-		for xOffset in range(_temp_spell.range.y):
+		for xOffset in range(_spells[_current_spell_index].range.y):
 			for yId in yIDs:
 				var remnant = remnant_prefab.instantiate()
 				
 				get_tree().current_scene.add_child(remnant)
 				remnant.spawn_reason = ElementInstance.SpawnReason.PLAYER
-				remnant.strength = Vector2i(_last_non_zero_direction.x * _temp_spell.strength, 0)
+				remnant.strength = Vector2i(_last_non_zero_direction.x * _spells[_current_spell_index].strength, 0)
 				var coord = offsetCell
 				coord.x = offsetCell.x + (xOffset * _last_non_zero_direction.x)
 				coord.y = yId
@@ -81,20 +97,20 @@ func _process(delta: float) -> void:
 				remnant.position = globalPos
 	elif _last_non_zero_direction.y != 0:
 		var xIDs: Array[int] = []
-		if _temp_spell.range.x % 2 == 0:
+		if _spells[_current_spell_index].range.x % 2 == 0:
 			xIDs = [offsetCell.x, offsetCell.x + 1]
 		else:
-			var maxX = (abs(_temp_spell.range.x) - 1) / 2
+			var maxX = (abs(_spells[_current_spell_index].range.x) - 1) / 2
 			xIDs.append(offsetCell.x)
 			for i in range(maxX):
 				xIDs.append(offsetCell.x + i + 1)
 				xIDs.append(offsetCell.x - i - 1)
 		
-		for yOffset in range(_temp_spell.range.y):
+		for yOffset in range(_spells[_current_spell_index].range.y):
 			for xId in xIDs:
 				var remnant = remnant_prefab.instantiate()
 				remnant.spawn_reason = ElementInstance.SpawnReason.PLAYER
-				remnant.strength = Vector2i(0, _last_non_zero_direction.y * _temp_spell.strength)
+				remnant.strength = Vector2i(0, _last_non_zero_direction.y * _spells[_current_spell_index].strength)
 				get_tree().current_scene.add_child(remnant)
 				
 				var coord = offsetCell

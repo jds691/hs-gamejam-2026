@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://1acwuh53bnlh"]
 
 [ext_resource type="Script" uid="uid://dtxniedltvpxx" path="res://scripts/player/archie.gd" id="1_po472"]
+[ext_resource type="Script" uid="uid://cnvna0t05mpgj" path="res://scripts/spells/spell.gd" id="2_db2ey"]
+[ext_resource type="Resource" uid="uid://buq3amp7j0ql5" path="res://spells/fire.tres" id="3_mx2w5"]
+[ext_resource type="Resource" uid="uid://x3xspffs3471" path="res://spells/water.tres" id="4_pgemh"]
+[ext_resource type="Resource" uid="uid://5e4c7p1gv7aa" path="res://spells/air.tres" id="5_2hyph"]
+[ext_resource type="Resource" uid="uid://c3emnk7bbslrc" path="res://spells/earth.tres" id="6_8uc5o"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8uocv"]
 size = Vector2(16, 16)
@@ -11,6 +16,7 @@ size = Vector2(16, 16)
 [node name="Archie" type="CharacterBody2D" unique_id=2025590803]
 script = ExtResource("1_po472")
 speed = 1000.0
+_spells = Array[ExtResource("2_db2ey")]([ExtResource("3_mx2w5"), ExtResource("4_pgemh"), ExtResource("5_2hyph"), ExtResource("6_8uc5o")])
 _fire_remnant = "uid://d10lygop2rmvu"
 _water_remnant = "uid://c46rqv7k1fisb"
 _air_remnant = "uid://j3j3gnfmlykp"
