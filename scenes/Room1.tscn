@@ -195,7 +195,6 @@ sources/3 = SubResource("TileSetAtlasSource_ir8iy")
 sources/4 = SubResource("TileSetAtlasSource_hqns4")
 sources/5 = SubResource("TileSetAtlasSource_x0ka3")
 
-<<<<<<< Updated upstream
 [node name="Node2D" type="Node2D" unique_id=831684236 node_paths=PackedStringArray("_tile_layers", "_entry_points", "_archie")]
 position = Vector2(107, 31)
 script = ExtResource("1_bc387")
@@ -207,14 +206,6 @@ _entry_points = {
 }
 _archie = NodePath("Archie")
 metadata/_custom_type_script = "uid://blxjiise8l674"
-=======
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_i1w2g"]
-size = Vector2(7.25, 8.4375)
-
-[node name="Node2D2" type="Node2D" unique_id=95534159]
-position = Vector2(107, 31)
-script = ExtResource("1_i1w2g")
->>>>>>> Stashed changes
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2126471803]
 unique_name_in_owner = true
