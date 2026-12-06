@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://dxxwfyxrjp36c"]
 
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="1_mdir4"]
+[ext_resource type="Script" uid="uid://blxjiise8l674" path="res://scripts/rooms/room.gd" id="1_nh68t"]
 [ext_resource type="Texture2D" uid="uid://duxttjwy8cqje" path="res://debug/uv.png" id="1_p8qts"]
 [ext_resource type="PackedScene" uid="uid://3hhlx6syn6s7" path="res://objects/taco_bell.tscn" id="4_ge8bb"]
 [ext_resource type="PackedScene" uid="uid://d10lygop2rmvu" path="res://objects/spells/fire_remnant.tscn" id="5_nh68t"]
@@ -740,10 +741,14 @@ texture = ExtResource("1_p8qts")
 [sub_resource type="TileSet" id="TileSet_0p48w"]
 sources/0 = SubResource("TileSetAtlasSource_10spk")
 
-[node name="Sandbox" type="Node2D" unique_id=116986751]
+[node name="Sandbox" type="Node2D" unique_id=1428717287 node_paths=PackedStringArray("_tile_layers")]
+script = ExtResource("1_nh68t")
+_tile_layers = {
+&"floor": NodePath("TileMapLayer")
+}
+metadata/_custom_type_script = "uid://blxjiise8l674"
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=662810892]
-unique_name_in_owner = true
 tile_map_data = PackedByteArray("AAD9//7/AAAAAAAAAAD+//7/AAABAAAAAAD///7/AAACAAAAAAAAAP7/AAADAAAAAAABAP7/AAAEAAAAAAACAP7/AAAFAAAAAAADAP7/AAAGAAAAAAADAP//AAAGAAEAAAACAP//AAAFAAEAAAABAP//AAAEAAEAAAAAAP//AAADAAEAAAD/////AAACAAEAAAD+////AAABAAEAAAD9////AAAAAAEAAAA=")
 tile_set = SubResource("TileSet_0p48w")
 

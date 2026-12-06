@@ -22,4 +22,3 @@ func get_primary_element() -> Spell.Element:
 		_:
 			assert(false)
 			return Spell.Element.FIRE
-			

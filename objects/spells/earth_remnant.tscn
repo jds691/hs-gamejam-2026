@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://o0xkvba7e5dt"]
 
-[ext_resource type="Script" uid="uid://irfbclmve1ty" path="res://scripts/spells/element_inst.gd" id="1_sewhx"]
+[ext_resource type="Script" uid="uid://c5n4wsdxotfwk" path="res://scripts/spells/earth_remnant.gd" id="1_sewhx"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0p48w"]
 size = Vector2(16, 16)
@@ -25,4 +25,4 @@ wait_time = 5.0
 one_shot = true
 autostart = true
 
-[connection signal="timeout" from="Timer" to="." method="_die"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

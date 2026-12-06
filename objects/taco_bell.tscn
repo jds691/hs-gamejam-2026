@@ -1,17 +1,18 @@
 [gd_scene format=3 uid="uid://3hhlx6syn6s7"]
 
-[ext_resource type="Script" uid="uid://bpyuyflyjcrnd" path="res://scripts/objects/taco_bell.gd" id="1_unppn"]
+[ext_resource type="Script" uid="uid://djo6oxbp3p0g3" path="res://scripts/spells/water_remnant.gd" id="1_unppn"]
 [ext_resource type="Texture2D" uid="uid://d2yk84oex3edv" path="res://debug/images-4.png" id="2_f3qhp"]
 [ext_resource type="AudioStream" uid="uid://b0nbysd85i8ho" path="res://debug/bong.mp3" id="3_u1my3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0p48w"]
 size = Vector2(16, 32)
 
-[node name="TacoBell" type="Area2D" unique_id=288519880 node_paths=PackedStringArray("audio")]
+[node name="TacoBell" type="Area2D" unique_id=940893873]
 monitorable = false
 script = ExtResource("1_unppn")
-audio = NodePath("AudioStreamPlayer")
-_reaction_mask = 5
+_element_mask = 2
+_reaction_mask = 1
+metadata/_custom_type_script = "uid://djo6oxbp3p0g3"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1222849592]
 texture = ExtResource("2_f3qhp")

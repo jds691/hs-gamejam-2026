@@ -3,7 +3,7 @@ extends CharacterBody2D
 
 # TODO: Spell "remnant" creation does not respect collision or walls
 
-signal active_spell_changed
+signal active_spell_changed(new_spell: Spell)
 
 var _direction: Vector2 
 var _last_non_zero_direction: Vector2
@@ -39,6 +39,7 @@ func _input(event: InputEvent) -> void:
 			_current_spell_index -= 1
 		
 		print('Current spell element is: %s' % _spells[_current_spell_index].element)
+		active_spell_changed.emit(_spells[_current_spell_index].element)
 	elif Input.is_action_just_pressed(&'player_cycle_spell_right'):
 		if _current_spell_index == _spells.size() - 1:
 			_current_spell_index = 0
@@ -46,13 +47,18 @@ func _input(event: InputEvent) -> void:
 			_current_spell_index += 1
 		
 		print('Current spell element is: %s' % _spells[_current_spell_index].element)
-		
+		active_spell_changed.emit(_spells[_current_spell_index].element)
 func _process(delta: float) -> void:
 	if not Input.is_action_just_pressed(&'ui_accept'):
 		return
+		
+	var layer = Room.current.get_tile_layer(&'floor')
+	if not layer:
+		return
+		
 	# A Cell ID is always returned even if it isn't filled in
-	var local = %TileMapLayer.to_local(position)
-	var cellID: Vector2i = %TileMapLayer.local_to_map(local)
+	var local = layer.to_local(position)
+	var cellID: Vector2i = layer.local_to_map(local)
 	print("Cell ID: %s" % cellID)
 	print("Cell POS: %s" % local)
 	var offsetCell = cellID
@@ -91,8 +97,8 @@ func _process(delta: float) -> void:
 				var coord = offsetCell
 				coord.x = offsetCell.x + (xOffset * _last_non_zero_direction.x)
 				coord.y = yId
-				var localPos = %TileMapLayer.map_to_local(coord)
-				var globalPos = %TileMapLayer.to_global(localPos)
+				var localPos = layer.map_to_local(coord)
+				var globalPos = layer.to_global(localPos)
 				
 				remnant.position = globalPos
 	elif _last_non_zero_direction.y != 0:
@@ -116,8 +122,8 @@ func _process(delta: float) -> void:
 				var coord = offsetCell
 				coord.y = offsetCell.y + (yOffset * _last_non_zero_direction.y)
 				coord.x = xId
-				var localPos = %TileMapLayer.map_to_local(coord)
-				var globalPos = %TileMapLayer.to_global(localPos)
+				var localPos = layer.map_to_local(coord)
+				var globalPos = layer.to_global(localPos)
 				
 				remnant.position = globalPos
 	else:

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dqayvm03nvibc"]
+
+[ext_resource type="Texture2D" uid="uid://cen5k2a6a0rs2" path="res://sprites/mud.png" id="1_jrxie"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jrxie"]
+radius = 40.0
+
+[node name="Mud" type="Area2D" unique_id=692473384]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=853684080]
+texture_filter = 1
+texture = ExtResource("1_jrxie")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=961676098]
+shape = SubResource("CircleShape2D_jrxie")

@@ -9,3 +9,7 @@ func _handle_water(_element, _strength, source: ElementInstance) -> void:
 	source.queue_free()
 	queue_free()
 	
+
+
+func _on_timer_timeout() -> void:
+	_die()

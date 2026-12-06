@@ -10,3 +10,7 @@ func _handle_base_interactions(element: Spell.Element, _strength, source: Elemen
 			# TODO: Handle fire spread
 			# Strength should??? already work
 			pass
+
+
+func _on_timer_timeout() -> void:
+	_die()
