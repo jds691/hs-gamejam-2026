@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bvctwaokf1m8k" path="res://Tiles/Water.png" id="1_2bg3b"]
 [ext_resource type="Texture2D" uid="uid://bh3s3bedh5ktl" path="res://Tiles/bridge.png" id="1_cnomf"]
-[ext_resource type="Script" uid="uid://blxjiise8l674" path="res://scripts/rooms/room.gd" id="1_klr73"]
+[ext_resource type="Script" uid="uid://dybh3luycrh7f" path="res://scripts/rooms/room4.gd" id="1_cv4os"]
 [ext_resource type="Texture2D" uid="uid://bd3ppj8drnbin" path="res://Tiles/lava.png" id="2_cnomf"]
 [ext_resource type="Texture2D" uid="uid://m5nn464xun4p" path="res://Tiles/walls.png" id="3_klr73"]
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="4_cv4os"]
@@ -197,7 +197,7 @@ sources/5 = SubResource("TileSetAtlasSource_fyrde")
 sources/0 = SubResource("TileSetAtlasSource_klr73")
 
 [node name="Node2D" type="Node2D" unique_id=732984017 node_paths=PackedStringArray("_tile_layers", "_entry_points", "_archie")]
-script = ExtResource("1_klr73")
+script = ExtResource("1_cv4os")
 _tile_layers = {
 &"floor": NodePath("TileMapLayer")
 }
@@ -239,3 +239,5 @@ position = Vector2(173, 250)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=154180023]
 position = Vector2(68, 246)
+
+[connection signal="torch_did_toggle" from="Torch" to="." method="_on_torch_torch_did_toggle"]
