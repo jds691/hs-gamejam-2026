@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cof24ex6iqj8n"]
+
+[ext_resource type="PackedScene" uid="uid://c7amgle2ll2fq" path="res://scripts/rooms/tile_map_layer.tscn" id="1_5a4x5"]
+[ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="2_exe21"]
+[ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/Player_Inventory.tres" id="3_ihx7y"]
+[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="4_a8xj6"]
+
+[node name="Node2D" type="Node2D" unique_id=1240760109]
+position = Vector2(107, 31)
+
+[node name="TileMapLayer" parent="." unique_id=5873374 instance=ExtResource("1_5a4x5")]
+position = Vector2(6, 18)
+
+[node name="Archie" parent="." unique_id=2025590803 instance=ExtResource("2_exe21")]
+position = Vector2(-19, 16)
+speed = 100.0
+Inv = ExtResource("3_ihx7y")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=891551877]
+
+[node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("4_a8xj6")]
+offset_top = 6.0
+offset_right = -188.0
+offset_bottom = -19.0
