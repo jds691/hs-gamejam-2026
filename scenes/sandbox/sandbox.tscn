@@ -3,8 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="1_mdir4"]
 [ext_resource type="Script" uid="uid://blxjiise8l674" path="res://scripts/rooms/room.gd" id="1_nh68t"]
 [ext_resource type="Texture2D" uid="uid://duxttjwy8cqje" path="res://debug/uv.png" id="1_p8qts"]
-[ext_resource type="PackedScene" uid="uid://3hhlx6syn6s7" path="res://objects/taco_bell.tscn" id="4_ge8bb"]
-[ext_resource type="PackedScene" uid="uid://d10lygop2rmvu" path="res://objects/spells/fire_remnant.tscn" id="5_nh68t"]
+[ext_resource type="PackedScene" uid="uid://cpbncvf5sxhcj" path="res://objects/torch.tscn" id="4_ge8bb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_10spk"]
 texture = ExtResource("1_p8qts")
@@ -741,23 +740,22 @@ texture = ExtResource("1_p8qts")
 [sub_resource type="TileSet" id="TileSet_0p48w"]
 sources/0 = SubResource("TileSetAtlasSource_10spk")
 
-[node name="Sandbox" type="Node2D" unique_id=1428717287 node_paths=PackedStringArray("_tile_layers")]
+[node name="Sandbox" type="Node2D" unique_id=1428717287 node_paths=PackedStringArray("_tile_layers", "_archie")]
 script = ExtResource("1_nh68t")
 _tile_layers = {
 &"floor": NodePath("TileMapLayer")
 }
+_archie = NodePath("Archie")
 metadata/_custom_type_script = "uid://blxjiise8l674"
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=662810892]
 tile_map_data = PackedByteArray("AAD9//7/AAAAAAAAAAD+//7/AAABAAAAAAD///7/AAACAAAAAAAAAP7/AAADAAAAAAABAP7/AAAEAAAAAAACAP7/AAAFAAAAAAADAP7/AAAGAAAAAAADAP//AAAGAAEAAAACAP//AAAFAAEAAAABAP//AAAEAAEAAAAAAP//AAADAAEAAAD/////AAACAAEAAAD+////AAABAAEAAAD9////AAAAAAEAAAA=")
 tile_set = SubResource("TileSet_0p48w")
 
-[node name="Torch" parent="." unique_id=288519880 instance=ExtResource("4_ge8bb")]
-position = Vector2(40, -16)
+[node name="Torch" parent="." unique_id=932576229 instance=ExtResource("4_ge8bb")]
+position = Vector2(24, -16)
 
 [node name="Archie" parent="." unique_id=2025590803 instance=ExtResource("1_mdir4")]
+speed = 250.0
 
 [node name="Camera2D" type="Camera2D" parent="Archie" unique_id=176300886]
-
-[node name="FireRemnant" parent="." unique_id=1563310300 instance=ExtResource("5_nh68t")]
-position = Vector2(16, -16)

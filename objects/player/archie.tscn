@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://d1dgcnh1xulqd" path="res://sprites/archie.png" id="7_mx2w5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8uocv"]
-size = Vector2(16, 16)
+size = Vector2(14, 14)
 
 [node name="Archie" type="CharacterBody2D" unique_id=2025590803]
 top_level = true

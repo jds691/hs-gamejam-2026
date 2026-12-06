@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cpbncvf5sxhcj"]
+
+[ext_resource type="Script" uid="uid://c1f4h638resuu" path="res://scripts/objects/torch.gd" id="1_i3qqe"]
+[ext_resource type="Texture2D" uid="uid://c4kesj6uxdeuo" path="res://sprites/torchoff.png" id="2_f3qhp"]
+[ext_resource type="Texture2D" uid="uid://buuakxw5xthxj" path="res://sprites/torchon.png" id="2_u1my3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0p48w"]
+size = Vector2(16, 16)
+
+[node name="Torch" type="Area2D" unique_id=516238740 node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_i3qqe")
+sprite = NodePath("Sprite2D")
+on_sprite = ExtResource("2_u1my3")
+off_sprite = ExtResource("2_f3qhp")
+_reaction_mask = 1
+metadata/_custom_type_script = "uid://c1f4h638resuu"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1986541758]
+texture_filter = 1
+texture = ExtResource("2_f3qhp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1739277662]
+shape = SubResource("RectangleShape2D_0p48w")
