@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpnla435o37so"
-path="res://.godot/imported/Sprite-0002.png-4e19b4752fabd9540cc3fc3c3ba1e2a7.ctex"
+uid="uid://pjrsggu18b7r"
+path="res://.godot/imported/inv.webp-74a433b206f7f69cd7d0fed21399af5e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Spare_Sprites/Sprite-0002.png"
-dest_files=["res://.godot/imported/Sprite-0002.png-4e19b4752fabd9540cc3fc3c3ba1e2a7.ctex"]
+source_file="res://Spare_Sprites/inv.webp"
+dest_files=["res://.godot/imported/inv.webp-74a433b206f7f69cd7d0fed21399af5e.ctex"]
 
 [params]
 

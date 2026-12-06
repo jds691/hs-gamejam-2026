@@ -10,7 +10,7 @@ size = Vector2(16, 16)
 
 [node name="Archie" type="CharacterBody2D" unique_id=2025590803]
 script = ExtResource("1_po472")
-speed = 500.0
+speed = 1000.0
 _fire_remnant = "uid://d10lygop2rmvu"
 _water_remnant = "uid://c46rqv7k1fisb"
 _air_remnant = "uid://j3j3gnfmlykp"
