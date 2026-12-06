@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="2_exe21"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/Player_Inventory.tres" id="3_ihx7y"]
 [ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="4_a8xj6"]
+[ext_resource type="Texture2D" uid="uid://bs6x2a35iwaip" path="res://sprites/brick.png" id="5_b2vw6"]
 
 [node name="Node2D" type="Node2D" unique_id=1240760109]
 position = Vector2(107, 31)
@@ -22,3 +23,7 @@ Inv = ExtResource("3_ihx7y")
 offset_top = 6.0
 offset_right = -188.0
 offset_bottom = -19.0
+
+[node name="Brick" type="Sprite2D" parent="." unique_id=237840970]
+position = Vector2(128, 312)
+texture = ExtResource("5_b2vw6")
