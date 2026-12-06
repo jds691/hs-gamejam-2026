@@ -14,6 +14,7 @@ size = Vector2(16, 16)
 size = Vector2(16, 16)
 
 [node name="Archie" type="CharacterBody2D" unique_id=2025590803]
+top_level = true
 script = ExtResource("1_po472")
 speed = 1000.0
 _spells = Array[ExtResource("2_db2ey")]([ExtResource("3_mx2w5"), ExtResource("4_pgemh"), ExtResource("5_2hyph"), ExtResource("6_8uc5o")])
