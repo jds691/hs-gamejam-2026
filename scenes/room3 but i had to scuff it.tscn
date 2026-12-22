@@ -1,6 +1,5 @@
 [gd_scene format=4 uid="uid://bbetk0mkpo1s6"]
 
-[ext_resource type="Script" uid="uid://blxjiise8l674" path="res://scripts/rooms/room.gd" id="1_65amd"]
 [ext_resource type="Texture2D" uid="uid://bvctwaokf1m8k" path="res://Tiles/Water.png" id="1_unrf8"]
 [ext_resource type="Texture2D" uid="uid://bd3ppj8drnbin" path="res://Tiles/lava.png" id="2_82gqn"]
 [ext_resource type="Texture2D" uid="uid://m5nn464xun4p" path="res://Tiles/walls.png" id="3_65amd"]
@@ -197,19 +196,7 @@ sources/5 = SubResource("TileSetAtlasSource_fyrde")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fpww7"]
 size = Vector2(7.25, 8.4375)
 
-[node name="Node2D" type="Node2D" unique_id=1248249087 node_paths=PackedStringArray("_tile_layers", "_entry_points", "_archie")]
-script = ExtResource("1_65amd")
-_tile_layers = {
-&"floor": NodePath("TileMapLayer")
-}
-_entry_points = {
-0: NodePath("Spawns/Up"),
-1: NodePath("Spawns/Down"),
-2: NodePath("Spawns/Left"),
-3: NodePath("Spawns/Right")
-}
-_archie = NodePath("Archie")
-metadata/_custom_type_script = "uid://blxjiise8l674"
+[node name="Node2D" type="Node2D" unique_id=1248249087]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2126471803]
 position = Vector2(28, 18)

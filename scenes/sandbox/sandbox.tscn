@@ -1,14 +1,12 @@
 [gd_scene format=4 uid="uid://dxxwfyxrjp36c"]
 
+[ext_resource type="Texture2D" uid="uid://duxttjwy8cqje" path="res://debug/uv.png" id="1_10spk"]
+[ext_resource type="Script" uid="uid://c6txjvo258258" path="res://scripts/rooms/sandbox.gd" id="1_ge8bb"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="1_mdir4"]
-[ext_resource type="Script" uid="uid://blxjiise8l674" path="res://scripts/rooms/room.gd" id="1_nh68t"]
 [ext_resource type="PackedScene" uid="uid://bu565tluf2666" path="res://objects/rock.tscn" id="4_ge8bb"]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_10spk"]
-load_path = "res://.godot/imported/uv.png-61aacce8034d50a8fd32aaa5f31c8a4c.ctex"
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_10spk"]
-texture = SubResource("CompressedTexture2D_10spk")
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ge8bb"]
+texture = ExtResource("1_10spk")
 texture_region_size = Vector2i(56, 56)
 0:0/0 = 0
 1:0/0 = 0
@@ -740,20 +738,25 @@ texture_region_size = Vector2i(56, 56)
 25:26/0 = 0
 26:26/0 = 0
 
-[sub_resource type="TileSet" id="TileSet_0p48w"]
-sources/0 = SubResource("TileSetAtlasSource_10spk")
+[sub_resource type="TileSet" id="TileSet_p8qts"]
+tile_size = Vector2i(56, 56)
+sources/0 = SubResource("TileSetAtlasSource_ge8bb")
 
-[node name="Sandbox" type="Node2D" unique_id=1428717287 node_paths=PackedStringArray("_tile_layers", "_archie")]
-script = ExtResource("1_nh68t")
+[node name="Sandbox" type="Node2D" unique_id=1661111179 node_paths=PackedStringArray("_tile_layers", "_entry_points", "_archie")]
+script = ExtResource("1_ge8bb")
+_room_id = &"sandbox"
 _tile_layers = {
 &"floor": NodePath("TileMapLayer")
 }
+_entry_points = {
+0: NodePath("TileMapLayer")
+}
 _archie = NodePath("Archie")
-metadata/_custom_type_script = "uid://blxjiise8l674"
+metadata/_custom_type_script = "uid://c6txjvo258258"
 
-[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=662810892]
-tile_map_data = PackedByteArray("AAD9//7/AAAAAAAAAAD+//7/AAABAAAAAAD///7/AAACAAAAAAAAAP7/AAADAAAAAAABAP7/AAAEAAAAAAACAP7/AAAFAAAAAAADAP7/AAAGAAAAAAADAP//AAAGAAEAAAACAP//AAAFAAEAAAABAP//AAAEAAEAAAAAAP//AAADAAEAAAD/////AAACAAEAAAD+////AAABAAEAAAD9////AAAAAAEAAAA=")
-tile_set = SubResource("TileSet_0p48w")
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=831897849]
+tile_map_data = PackedByteArray("AAD8////AAAAAAAAAAD9////AAABAAAAAAD+////AAACAAAAAAD/////AAADAAAAAAAAAP//AAAEAAAAAAABAP//AAAFAAAAAAACAP//AAAGAAAAAAD8/wAAAAAAAAEAAAD9/wAAAAABAAEAAAD+/wAAAAACAAEAAAD//wAAAAADAAEAAAAAAAAAAAAEAAEAAAABAAAAAAAFAAEAAAACAAAAAAAGAAEAAAA=")
+tile_set = SubResource("TileSet_p8qts")
 
 [node name="Archie" parent="." unique_id=2025590803 instance=ExtResource("1_mdir4")]
 speed = 250.0
