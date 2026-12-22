@@ -1,4 +1,4 @@
-class_name RockToggle
+class_name ElementToggle
 extends SpellReactor
 
 signal switch_switched

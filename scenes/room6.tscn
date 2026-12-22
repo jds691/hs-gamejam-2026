@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cof24ex6iqj8n"]
 
 [ext_resource type="Texture2D" uid="uid://bvctwaokf1m8k" path="res://Tiles/Water.png" id="1_61fb2"]
-[ext_resource type="Script" uid="uid://blxjiise8l674" path="res://scripts/rooms/room.gd" id="1_uaxdy"]
+[ext_resource type="Script" uid="uid://dyh3a8ajwj0q" path="res://scripts/rooms/room6.gd" id="1_uaxdy"]
 [ext_resource type="Texture2D" uid="uid://bd3ppj8drnbin" path="res://Tiles/lava.png" id="2_dnee6"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="2_exe21"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/Player_Inventory.tres" id="3_ihx7y"]
@@ -9,7 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="4_a8xj6"]
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="4_u78ll"]
 [ext_resource type="PackedScene" uid="uid://bu565tluf2666" path="res://objects/rock.tscn" id="8_61fb2"]
-[ext_resource type="PackedScene" uid="uid://br2fs6g1sp73u" path="res://objects/rock_toggle.tscn" id="9_dnee6"]
+[ext_resource type="PackedScene" uid="uid://br2fs6g1sp73u" path="res://objects/element_toggle.tscn" id="9_dnee6"]
+[ext_resource type="Script" uid="uid://s8tx8xonr31o" path="res://scenes/scene_change.gd" id="11_u78ll"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
 texture = ExtResource("1_61fb2")
@@ -195,9 +196,13 @@ sources/3 = SubResource("TileSetAtlasSource_ecvee")
 sources/4 = SubResource("TileSetAtlasSource_b585f")
 sources/5 = SubResource("TileSetAtlasSource_fyrde")
 
-[node name="Node2D" type="Node2D" unique_id=1285644114 node_paths=PackedStringArray("_tile_layers", "_entry_points", "_archie")]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0p48w"]
+size = Vector2(15, 15)
+
+[node name="Node2D" type="Node2D" unique_id=1971177973 node_paths=PackedStringArray("_tile_layers", "_entry_points", "_archie")]
 texture_filter = 1
 script = ExtResource("1_uaxdy")
+_room_id = &"6"
 _tile_layers = {
 &"floor": NodePath("TileMapLayer")
 }
@@ -206,7 +211,7 @@ _entry_points = {
 1: NodePath("DownSpawn")
 }
 _archie = NodePath("Archie")
-metadata/_custom_type_script = "uid://blxjiise8l674"
+metadata/_custom_type_script = "uid://dyh3a8ajwj0q"
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=5873374]
 position = Vector2(6, 18)
@@ -227,6 +232,7 @@ offset_bottom = -19.0
 
 [node name="RockToggle" parent="." unique_id=2073964951 instance=ExtResource("9_dnee6")]
 position = Vector2(-66, 154)
+_reaction_mask = 8
 
 [node name="Rock" parent="." unique_id=1171918141 instance=ExtResource("8_61fb2")]
 position = Vector2(126, 331)
@@ -243,3 +249,24 @@ position = Vector2(-2, 337)
 [node name="Camera2D" type="Camera2D" parent="." unique_id=581478787]
 position = Vector2(46, 250)
 zoom = Vector2(1.5, 1.5)
+
+[node name="ChangeTriggers" type="Node2D" parent="." unique_id=426707744]
+
+[node name="DownTrigger" type="Area2D" parent="ChangeTriggers" unique_id=1116821421]
+position = Vector2(-2, 377)
+script = ExtResource("11_u78ll")
+_entry_direction = 1
+_target_scene = "uid://b40sdhwhua5kd"
+metadata/_custom_type_script = "uid://s8tx8xonr31o"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ChangeTriggers/DownTrigger" unique_id=98788271]
+shape = SubResource("RectangleShape2D_0p48w")
+
+[node name="UpTrigger" type="Area2D" parent="ChangeTriggers" unique_id=310706690]
+position = Vector2(94, 123)
+script = ExtResource("11_u78ll")
+_target_scene = "uid://btvnpnv1hcfxh"
+metadata/_custom_type_script = "uid://s8tx8xonr31o"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ChangeTriggers/UpTrigger" unique_id=1948612108]
+shape = SubResource("RectangleShape2D_0p48w")

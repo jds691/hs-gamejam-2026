@@ -193,8 +193,19 @@ sources/3 = SubResource("TileSetAtlasSource_ecvee")
 sources/4 = SubResource("TileSetAtlasSource_b585f")
 sources/5 = SubResource("TileSetAtlasSource_fyrde")
 
-[node name="Node2D" type="Node2D" unique_id=809111007]
+[node name="Node2D" type="Node2D" unique_id=809111007 node_paths=PackedStringArray("_tile_layers", "_entry_points", "_archie")]
 script = ExtResource("1_ewye0")
+_room_id = null
+_tile_layers = {
+&"floor": NodePath("TileMapLayer")
+}
+_entry_points = {
+0: NodePath("Spawns/Up"),
+1: NodePath("Spawns/Down"),
+2: NodePath("Spawns/Left"),
+3: NodePath("Spawns/Right")
+}
+_archie = NodePath("Archie")
 metadata/_custom_type_script = "uid://blxjiise8l674"
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2126471803]

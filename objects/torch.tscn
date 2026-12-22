@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://buuakxw5xthxj" path="res://sprites/torchon.png" id="2_u1my3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0p48w"]
-size = Vector2(16, 16)
+size = Vector2(15, 15)
 
 [node name="Torch" type="Area2D" unique_id=516238740 node_paths=PackedStringArray("sprite")]
 script = ExtResource("1_i3qqe")

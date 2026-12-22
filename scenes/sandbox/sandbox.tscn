@@ -2,11 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="1_mdir4"]
 [ext_resource type="Script" uid="uid://blxjiise8l674" path="res://scripts/rooms/room.gd" id="1_nh68t"]
-[ext_resource type="Texture2D" uid="uid://duxttjwy8cqje" path="res://debug/uv.png" id="1_p8qts"]
 [ext_resource type="PackedScene" uid="uid://bu565tluf2666" path="res://objects/rock.tscn" id="4_ge8bb"]
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_10spk"]
+load_path = "res://.godot/imported/uv.png-61aacce8034d50a8fd32aaa5f31c8a4c.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_10spk"]
-texture = ExtResource("1_p8qts")
+texture = SubResource("CompressedTexture2D_10spk")
+texture_region_size = Vector2i(56, 56)
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0

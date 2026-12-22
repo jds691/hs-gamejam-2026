@@ -1,3 +1,4 @@
+@abstract
 class_name Room
 extends Node2D
 
@@ -9,14 +10,16 @@ enum EntryDirection {UP,DOWN,LEFT,RIGHT}
 static var _enter_direction: EntryDirection = EntryDirection.DOWN
 
 @export
+var _room_id: StringName
+@export
 var _tile_layers: Dictionary[StringName, TileMapLayer]
 @export
 var _entry_points: Dictionary[EntryDirection, Node2D]
 @export
 var _archie: Archie
+var _flags: int
 var _elemental_remnants: Dictionary[int, Resource]
 var _reactions: Dictionary[ElementReaction, Resource]
-var NewRoom = 1
 
 func _init() -> void:
 	_elemental_remnants = {
@@ -32,13 +35,13 @@ func _init() -> void:
 		ElementReaction.MUD: load('res://objects/spells/mixes/mud.tscn')
 	}
 
-func _NewRoom() -> void:
-	if NewRoom == 1:
-		get_tree().reload_current_scene()
-		NewRoom = 0
-
 func _enter_tree() -> void:
 	Room.current = self
+	if RoomManager.has_flags_for_room(_room_id):
+		_flags = RoomManager.get_flags_for_room(_room_id)
+	else:
+		RoomManager.update_flags_for_room(_room_id, default_flags())
+		_flags = default_flags()
 	
 func _ready() -> void:
 	match _enter_direction:
@@ -50,6 +53,8 @@ func _ready() -> void:
 			_archie.position = _entry_points[EntryDirection.RIGHT].position if _entry_points.has(EntryDirection.RIGHT) else position
 		EntryDirection.RIGHT:
 			_archie.position = _entry_points[EntryDirection.LEFT].position if _entry_points.has(EntryDirection.LEFT) else position
+	# TODO: Move elsewhere
+	# SaveManager.save_loaded_slot()
 
 func get_tile_layer(name: StringName) -> TileMapLayer:
 	return _tile_layers.get(name)
@@ -73,7 +78,7 @@ func spawn_remnant(relative_layer: StringName, position: Vector2i, element: Spel
 	instance.position = globalPosition
 	add_child(instance)
 	return instance
-	
+
 func spawn_reaction(relative_layer: StringName, position: Vector2i, reaction: ElementReaction) -> Node2D:
 	var instance: Node2D = _reactions.get(reaction).instantiate()
 	
@@ -83,3 +88,6 @@ func spawn_reaction(relative_layer: StringName, position: Vector2i, reaction: El
 	instance.position = globalPosition
 	add_child(instance)
 	return instance
+
+@abstract
+func default_flags() -> int

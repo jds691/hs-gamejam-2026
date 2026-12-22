@@ -14,6 +14,11 @@ config/name="Archie Against AI"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+RoomManager="*uid://b0pa8uyjlvkx8"
+SaveManager="*uid://575xonxh1sfu"
+
 [display]
 
 window/size/viewport_width=640

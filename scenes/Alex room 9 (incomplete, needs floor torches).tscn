@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="5_btmp0"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/Player_Inventory.tres" id="6_iwckm"]
 [ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="7_2gi6a"]
+[ext_resource type="PackedScene" uid="uid://cpbncvf5sxhcj" path="res://objects/torch.tscn" id="9_ww4xq"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
 texture = ExtResource("1_0m7tn")
@@ -235,3 +236,14 @@ position = Vector2(-88, -9)
 
 [node name="DownSpawn" type="Node2D" parent="." unique_id=700475694]
 position = Vector2(7, 81)
+
+[node name="Torches" type="Node2D" parent="." unique_id=1226432105]
+
+[node name="T1" parent="Torches" unique_id=516238740 instance=ExtResource("9_ww4xq")]
+position = Vector2(8, -8)
+
+[node name="T2" parent="Torches" unique_id=31250268 instance=ExtResource("9_ww4xq")]
+position = Vector2(8, 8)
+
+[node name="T3" parent="Torches" unique_id=1602469875 instance=ExtResource("9_ww4xq")]
+position = Vector2(8, 24)

@@ -281,7 +281,7 @@ position = Vector2(178, 251)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1195783515]
 position = Vector2(72, 249)
-zoom = Vector2(1.5, 1.5)
+zoom = Vector2(1.55, 1.55)
 
 [connection signal="body_entered" from="SceneChange" to="SceneChange" method="_on_body_entered"]
 [connection signal="body_exited" from="SceneChange" to="SceneChange" method="_on_body_exited"]
