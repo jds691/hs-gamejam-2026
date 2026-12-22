@@ -3,6 +3,8 @@ extends CharacterBody2D
 
 # TODO: Spell "remnant" creation does not respect collision or walls
 
+static var current: Archie
+
 signal active_spell_changed(new_spell: Spell)
 
 var _direction: Vector2 
@@ -24,6 +26,12 @@ var _water_remnant: String
 var _air_remnant: String
 @export_file("*.tscn")
 var _earth_remnant: String
+
+func get_last_non_zero_direction() -> Vector2:
+	return _last_non_zero_direction
+	
+func _enter_tree() -> void:
+	current = self
 
 func _input(event: InputEvent) -> void:
 	_direction.x = Input.get_axis("player_move_left","player_move_right")
@@ -48,6 +56,7 @@ func _input(event: InputEvent) -> void:
 		
 		print('Current spell element is: %s' % _spells[_current_spell_index].element)
 		active_spell_changed.emit(_spells[_current_spell_index].element)
+		
 func _process(delta: float) -> void:
 	if not Input.is_action_just_pressed(&'ui_accept'):
 		return

@@ -7,6 +7,7 @@
 [ext_resource type="Resource" uid="uid://5e4c7p1gv7aa" path="res://spells/air.tres" id="5_2hyph"]
 [ext_resource type="Resource" uid="uid://c3emnk7bbslrc" path="res://spells/earth.tres" id="6_8uc5o"]
 [ext_resource type="Texture2D" uid="uid://d1dgcnh1xulqd" path="res://sprites/archie.png" id="7_mx2w5"]
+[ext_resource type="Script" uid="uid://pgcop04ug3bq" path="res://scripts/interaction/player_interactor.gd" id="8_pgemh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8uocv"]
 size = Vector2(14, 14)
@@ -21,9 +22,19 @@ _water_remnant = "uid://c46rqv7k1fisb"
 _air_remnant = "uid://j3j3gnfmlykp"
 _earth_remnant = "uid://bu565tluf2666"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1414642838]
-shape = SubResource("RectangleShape2D_8uocv")
-
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1074723042]
 texture_filter = 1
 texture = ExtResource("7_mx2w5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1414642838]
+shape = SubResource("RectangleShape2D_8uocv")
+
+[node name="PlayerInteractor" type="Node2D" parent="." unique_id=853525925 node_paths=PackedStringArray("_player")]
+script = ExtResource("8_pgemh")
+_player = NodePath("..")
+metadata/_custom_type_script = "uid://pgcop04ug3bq"
+
+[node name="RayCast" type="RayCast2D" parent="PlayerInteractor" unique_id=352243121]
+target_position = Vector2(0, 16)
+collide_with_areas = true
+collide_with_bodies = false

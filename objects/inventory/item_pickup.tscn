@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://nh5jqhgt15db"]
+
+[ext_resource type="Script" uid="uid://b54bs13pf06vh" path="res://scripts/inventory/item_pickup.gd" id="1_lou6h"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_lou6h"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k00jj"]
+size = Vector2(15, 15)
+
+[node name="ItemPickup" type="Area2D" unique_id=903919291]
+monitoring = false
+script = ExtResource("1_lou6h")
+interaction_prompt = "Pickup"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1782530313]
+texture = SubResource("PlaceholderTexture2D_lou6h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=81174052]
+shape = SubResource("RectangleShape2D_k00jj")

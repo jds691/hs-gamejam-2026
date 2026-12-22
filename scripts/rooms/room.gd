@@ -18,6 +18,7 @@ var _entry_points: Dictionary[EntryDirection, Node2D]
 @export
 var _archie: Archie
 var _flags: int
+var _initial_flags: int
 var _elemental_remnants: Dictionary[int, Resource]
 var _reactions: Dictionary[ElementReaction, Resource]
 
@@ -42,6 +43,11 @@ func _enter_tree() -> void:
 	else:
 		RoomManager.update_flags_for_room(_room_id, default_flags())
 		_flags = default_flags()
+	_initial_flags = _flags
+	
+func _exit_tree() -> void:
+	if not OS.is_debug_build() and _flags != _initial_flags:
+		SaveManager.save_loaded_slot()
 	
 func _ready() -> void:
 	match _enter_direction:
@@ -53,8 +59,6 @@ func _ready() -> void:
 			_archie.position = _entry_points[EntryDirection.RIGHT].position if _entry_points.has(EntryDirection.RIGHT) else position
 		EntryDirection.RIGHT:
 			_archie.position = _entry_points[EntryDirection.LEFT].position if _entry_points.has(EntryDirection.LEFT) else position
-	# TODO: Move elsewhere
-	# SaveManager.save_loaded_slot()
 
 func get_tile_layer(name: StringName) -> TileMapLayer:
 	return _tile_layers.get(name)
