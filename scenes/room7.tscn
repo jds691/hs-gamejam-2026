@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="5_rm3ll"]
 [ext_resource type="PackedScene" uid="uid://cpbncvf5sxhcj" path="res://objects/torch.tscn" id="6_e5pif"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="7_to4ej"]
-[ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/Player_Inventory.tres" id="8_jvckx"]
+[ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="8_jvckx"]
 [ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="9_uo5fj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]

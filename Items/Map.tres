@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://c7cadprvxkwcs"]
 
-[ext_resource type="Script" uid="uid://i13h8ttqgcd7" path="res://Inventory/Inventory_Item.gd" id="1_jjfxh"]
+[ext_resource type="Script" uid="uid://i13h8ttqgcd7" path="res://scripts/inventory/inventory_item.gd" id="1_jjfxh"]
 [ext_resource type="Texture2D" uid="uid://n1ohvajf4yn5" path="res://Spare_Sprites/Sprite-0002.png" id="2_r4w21"]
 
 [resource]

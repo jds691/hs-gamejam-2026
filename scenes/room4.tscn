@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="6_rgl1u"]
 [ext_resource type="PackedScene" uid="uid://cpbncvf5sxhcj" path="res://objects/torch.tscn" id="7_cikox"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="8_cl5w0"]
-[ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/Player_Inventory.tres" id="9_dhxj8"]
+[ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="9_dhxj8"]
 [ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="10_1ok7q"]
 [ext_resource type="Script" uid="uid://s8tx8xonr31o" path="res://scenes/scene_change.gd" id="11_mfne7"]
 [ext_resource type="AudioStream" uid="uid://b0nbysd85i8ho" path="res://debug/bong.mp3" id="12_2rspr"]
