@@ -18,7 +18,9 @@ var item: InvItem:
 var quantity: int
 
 func interact() -> void:
-	# TODO: Replace with something robust and persistent
+	if item == null:
+		return
+		
 	Archie.current.Inv.items.append(item)
 	picked_up.emit()
 	queue_free()

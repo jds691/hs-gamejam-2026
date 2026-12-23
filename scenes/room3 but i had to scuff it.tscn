@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="4_l333f"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="5_jocp0"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="6_do25j"]
-[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="7_cyef6"]
+[ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="8_65amd"]
 [ext_resource type="Script" uid="uid://s8tx8xonr31o" path="res://scenes/scene_change.gd" id="8_82gqn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
@@ -208,15 +208,6 @@ position = Vector2(175, 180)
 speed = 100.0
 Inv = ExtResource("6_do25j")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1113053960]
-
-[node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("7_cyef6")]
-visible = false
-offset_left = 0.0
-offset_top = 2.0
-offset_right = -187.0
-offset_bottom = -23.0
-
 [node name="SceneChange" type="Area2D" parent="." unique_id=1525606013]
 script = ExtResource("8_82gqn")
 _target_scene = "uid://c85b1m8mmv6fq"
@@ -269,6 +260,8 @@ position = Vector2(178, 251)
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1195783515]
 position = Vector2(72, 249)
 zoom = Vector2(1.55, 1.55)
+
+[node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("8_65amd")]
 
 [connection signal="body_entered" from="SceneChange" to="SceneChange" method="_on_body_entered"]
 [connection signal="body_exited" from="SceneChange" to="SceneChange" method="_on_body_exited"]

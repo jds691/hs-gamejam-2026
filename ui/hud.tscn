@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bfjt7qcgs7dyo"]
+
+[ext_resource type="Script" uid="uid://b881lkbpne4e1" path="res://scripts/ui/hud.gd" id="1_546lt"]
+[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="1_rbyyf"]
+[ext_resource type="PackedScene" uid="uid://c6tvfshbe6oag" path="res://ui/interaction_prompt.tscn" id="2_276te"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1139831351]
+script = ExtResource("1_546lt")
+
+[node name="Inventory_UI" parent="." unique_id=580366718 instance=ExtResource("1_rbyyf")]
+
+[node name="InteractionPrompt" parent="." unique_id=1247399137 instance=ExtResource("2_276te")]

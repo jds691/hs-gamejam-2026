@@ -6,10 +6,10 @@
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="2_exe21"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="3_ihx7y"]
 [ext_resource type="Texture2D" uid="uid://m5nn464xun4p" path="res://Tiles/walls.png" id="3_uaxdy"]
-[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="4_a8xj6"]
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="4_u78ll"]
 [ext_resource type="PackedScene" uid="uid://bu565tluf2666" path="res://objects/rock.tscn" id="8_61fb2"]
 [ext_resource type="PackedScene" uid="uid://br2fs6g1sp73u" path="res://objects/element_toggle.tscn" id="9_dnee6"]
+[ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="11_dk65i"]
 [ext_resource type="Script" uid="uid://s8tx8xonr31o" path="res://scenes/scene_change.gd" id="11_u78ll"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
@@ -223,13 +223,6 @@ position = Vector2(-19, 16)
 speed = 100.0
 Inv = ExtResource("3_ihx7y")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=891551877]
-
-[node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("4_a8xj6")]
-offset_top = 6.0
-offset_right = -188.0
-offset_bottom = -19.0
-
 [node name="RockToggle" parent="." unique_id=2073964951 instance=ExtResource("9_dnee6")]
 position = Vector2(-66, 154)
 _reaction_mask = 8
@@ -270,3 +263,5 @@ metadata/_custom_type_script = "uid://s8tx8xonr31o"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ChangeTriggers/UpTrigger" unique_id=1948612108]
 shape = SubResource("RectangleShape2D_0p48w")
+
+[node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("11_dk65i")]

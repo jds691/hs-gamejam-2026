@@ -5,8 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="2_vmigs"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="3_66hnl"]
 [ext_resource type="Texture2D" uid="uid://m5nn464xun4p" path="res://Tiles/walls.png" id="3_x5c20"]
-[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="4_24646"]
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="4_opq6q"]
+[ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="7_24646"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
 texture = ExtResource("1_24646")
@@ -203,13 +203,6 @@ position = Vector2(-19, 16)
 speed = 100.0
 Inv = ExtResource("3_66hnl")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=891551877]
-
-[node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("4_24646")]
-offset_top = 6.0
-offset_right = -188.0
-offset_bottom = -19.0
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=335241004]
 position = Vector2(-7, 6)
 zoom = Vector2(1.5, 1.5)
@@ -227,3 +220,5 @@ position = Vector2(-121, 9)
 
 [node name="Right" type="Node2D" parent="Spawns" unique_id=190606879]
 position = Vector2(104, 10)
+
+[node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("7_24646")]

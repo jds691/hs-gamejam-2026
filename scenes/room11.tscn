@@ -7,8 +7,8 @@
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="3_u1b41"]
 [ext_resource type="Texture2D" uid="uid://b4piwkqsfyvev" path="res://sprites/Anarchist_Wizard.png" id="4_eva5k"]
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="4_utlr2"]
-[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="5_mpbwa"]
 [ext_resource type="Texture2D" uid="uid://crk2ihqfddkfs" path="res://sprites/Anarchy.png" id="6_j52qh"]
+[ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="9_eva5k"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
 texture = ExtResource("1_eva5k")
@@ -215,14 +215,6 @@ position = Vector2(64, -48)
 scale = Vector2(0.7238074, 0.5999975)
 texture = ExtResource("6_j52qh")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=91111763]
-
-[node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("5_mpbwa")]
-offset_left = -63.0
-offset_top = 33.0
-offset_right = -250.0
-offset_bottom = 8.0
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1503706103]
 position = Vector2(7, 24)
 zoom = Vector2(1.5, 1.5)
@@ -232,3 +224,5 @@ position = Vector2(-105, -9)
 
 [node name="DownSpawn" type="Node2D" parent="." unique_id=367360605]
 position = Vector2(7, 102)
+
+[node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("9_eva5k")]

@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://c6txjvo258258" path="res://scripts/rooms/sandbox.gd" id="1_ge8bb"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="1_mdir4"]
 [ext_resource type="PackedScene" uid="uid://bu565tluf2666" path="res://objects/rock.tscn" id="4_ge8bb"]
+[ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="5_nh68t"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ge8bb"]
 texture = ExtResource("1_10spk")
@@ -765,3 +766,5 @@ speed = 250.0
 
 [node name="Rock" parent="." unique_id=1171918141 instance=ExtResource("4_ge8bb")]
 position = Vector2(40, -8)
+
+[node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("5_nh68t")]

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c6tvfshbe6oag"]
+
+[ext_resource type="Script" uid="uid://c0ntml0u3m3vm" path="res://scripts/ui/interaction_prompt.gd" id="1_np0qw"]
+
+[node name="InteractionPrompt" type="VBoxContainer" unique_id=1125441111]
+offset_right = 67.0
+offset_bottom = 50.0
+script = ExtResource("1_np0qw")
+
+[node name="Prompt" type="Label" parent="." unique_id=866801298]
+layout_mode = 2
+text = "prompt"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Key" type="Label" parent="." unique_id=886033914]
+layout_mode = 2
+text = "F"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true

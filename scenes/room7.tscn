@@ -9,9 +9,9 @@
 [ext_resource type="Resource" uid="uid://dfbp3fqcbfw1n" path="res://Items/broken_key.tres" id="6_p4vhh"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="7_to4ej"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="8_jvckx"]
-[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="9_uo5fj"]
 [ext_resource type="Script" uid="uid://s8tx8xonr31o" path="res://scenes/scene_change.gd" id="11_nn1tw"]
 [ext_resource type="AudioStream" uid="uid://b0nbysd85i8ho" path="res://debug/bong.mp3" id="12_2ffaw"]
+[ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="12_rm3ll"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
 texture = ExtResource("2_p4vhh")
@@ -224,6 +224,7 @@ tile_set = SubResource("TileSet_8mb15")
 position = Vector2(158, 26)
 item = ExtResource("6_p4vhh")
 quantity = 1
+prompt_offset = null
 
 [node name="T7" parent="." unique_id=1173071673 instance=ExtResource("6_e5pif")]
 position = Vector2(78, 154)
@@ -253,10 +254,6 @@ position = Vector2(78, 170)
 position = Vector2(133, 174)
 speed = 100.0
 Inv = ExtResource("8_jvckx")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=891551877]
-
-[node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("9_uo5fj")]
 
 [node name="DownSpawn" type="Node2D" parent="." unique_id=1518282620]
 position = Vector2(78, 312)
@@ -291,6 +288,8 @@ shape = SubResource("RectangleShape2D_2ffaw")
 
 [node name="Jingle" type="AudioStreamPlayer" parent="." unique_id=1851841794]
 stream = ExtResource("12_2ffaw")
+
+[node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("12_rm3ll")]
 
 [connection signal="torch_did_toggle" from="T7" to="." method="_on_t_7_torch_did_toggle"]
 [connection signal="torch_did_toggle" from="T6" to="." method="_on_t_6_torch_did_toggle"]

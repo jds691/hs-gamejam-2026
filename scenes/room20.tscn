@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="4_um7k8"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="5_gymy2"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="6_oruhq"]
-[ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="7_88pbw"]
+[ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="8_5fcff"]
 [ext_resource type="Texture2D" uid="uid://cjwtc2blkgp0c" path="res://sprites/Scroll_Of_Solidification.png" id="8_scrdm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
@@ -205,14 +205,6 @@ position = Vector2(-19, 16)
 speed = 100.0
 Inv = ExtResource("6_oruhq")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=725782267]
-
-[node name="Inventory_UI" parent="CanvasLayer" unique_id=580366718 instance=ExtResource("7_88pbw")]
-offset_left = -170.0
-offset_top = 30.0
-offset_right = -357.0
-offset_bottom = 5.0
-
 [node name="ScrollOfSolidification" type="Sprite2D" parent="." unique_id=636451211]
 position = Vector2(55, 59)
 texture = ExtResource("8_scrdm")
@@ -225,3 +217,5 @@ position = Vector2(128, -5)
 [node name="Camera2D" type="Camera2D" parent="." unique_id=83871344]
 position = Vector2(13, -6)
 zoom = Vector2(1.5, 1.5)
+
+[node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("8_5fcff")]

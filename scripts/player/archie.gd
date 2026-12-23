@@ -14,6 +14,10 @@ var speed: float
 @export
 var Inv: Inventory
 
+var interactor: PlayerInteractor:
+	get():
+		return $PlayerInteractor
+
 @export
 var _spells: Array[Spell]
 var _current_spell_index: int = 0
