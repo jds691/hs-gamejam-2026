@@ -11,3 +11,10 @@ func display(prompt: String, location: Vector2) -> void:
 	
 func remove() -> void:
 	self.visible = false
+	
+func _input(event: InputEvent) -> void:
+	if event.device == InputEvent.DEVICE_ID_KEYBOARD or event.device == InputEvent.DEVICE_ID_MOUSE:
+		$Key.text = "F"
+	else:
+		# TODO: Change per device type as needed
+		$Key.text = "B"

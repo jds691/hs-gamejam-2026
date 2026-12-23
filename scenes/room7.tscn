@@ -224,7 +224,6 @@ tile_set = SubResource("TileSet_8mb15")
 position = Vector2(158, 26)
 item = ExtResource("6_p4vhh")
 quantity = 1
-prompt_offset = null
 
 [node name="T7" parent="." unique_id=1173071673 instance=ExtResource("6_e5pif")]
 position = Vector2(78, 154)
