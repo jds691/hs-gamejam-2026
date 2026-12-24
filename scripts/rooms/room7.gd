@@ -112,3 +112,16 @@ func _check_clear_condition() -> void:
 		
 func default_flags() -> int:
 	return 255
+	
+func debug_flag_names() -> Array[String]:
+	return [
+		"Torch 1 ON",
+		"Torch 2 ON",
+		"Torch 3 ON",
+		"Torch 4 ON",
+		"Torch 5 ON",
+		"Torch 6 ON",
+		"Torch 7 ON",
+		"Torch 8 ON",
+		"Key Collected?"
+	]

@@ -95,3 +95,6 @@ func spawn_reaction(relative_layer: StringName, position: Vector2i, reaction: El
 
 @abstract
 func default_flags() -> int
+
+func debug_flag_names() -> Array[String]:
+	return []

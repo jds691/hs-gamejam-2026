@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://b1ua735ba1frq"]
+
+[ext_resource type="Script" uid="uid://c3x71luu1r7xr" path="res://scripts/debug/debug_menu.gd" id="1_m057r"]
+
+[node name="DebugMenu" type="Control" unique_id=561271141 node_paths=PackedStringArray("_room_flags_item_list")]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m057r")
+_room_flags_item_list = NodePath("PanelContainer/Root/ItemList")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1422351439]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -55.0
+offset_bottom = 23.0
+grow_horizontal = 0
+
+[node name="Root" type="VBoxContainer" parent="PanelContainer" unique_id=1988880952]
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+
+[node name="Title" type="Label" parent="PanelContainer/Root" unique_id=318637684]
+layout_mode = 2
+text = "Debug"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Room" type="Label" parent="PanelContainer/Root" unique_id=522001857]
+layout_mode = 2
+text = "Room Settings"
+
+[node name="Scene" type="Label" parent="PanelContainer/Root" unique_id=1739167301]
+layout_mode = 2
+text = "Scene:"
+horizontal_alignment = 2
+
+[node name="ID" type="Label" parent="PanelContainer/Root" unique_id=169374623]
+layout_mode = 2
+text = "ID:"
+horizontal_alignment = 2
+
+[node name="Flag Controls" type="Label" parent="PanelContainer/Root" unique_id=1151626226]
+layout_mode = 2
+text = "Flag Controls"
+
+[node name="Current flags" type="Label" parent="PanelContainer/Root" unique_id=1853210286]
+layout_mode = 2
+text = "Current:"
+horizontal_alignment = 2
+
+[node name="ItemList" type="ItemList" parent="PanelContainer/Root" unique_id=2021449577]
+layout_mode = 2
+select_mode = 2
+allow_search = false
+auto_width = true
+auto_height = true
+item_count = 2
+item_0/text = "TEMP"
+item_1/text = "rwrawr"
+
+[node name="ReloadFlags" type="Button" parent="PanelContainer/Root" unique_id=2042110382]
+layout_mode = 2
+text = "Reload with flags"
+
+[node name="ResetFlags" type="Button" parent="PanelContainer/Root" unique_id=1934579808]
+layout_mode = 2
+text = "Reset"
+
+[connection signal="multi_selected" from="PanelContainer/Root/ItemList" to="." method="_on_room_flags_selection_changed"]
+[connection signal="pressed" from="PanelContainer/Root/ReloadFlags" to="." method="_on_reload_flags_pressed"]
+[connection signal="pressed" from="PanelContainer/Root/ResetFlags" to="." method="_on_reset_flags_pressed"]

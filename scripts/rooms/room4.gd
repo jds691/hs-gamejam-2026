@@ -32,3 +32,8 @@ func _on_torch_torch_did_toggle(is_on: bool) -> void:
 		
 func default_flags() -> int:
 	return 0
+	
+func debug_flag_names() -> Array[String]:
+	return [
+		"Bridge Active?"
+	]
