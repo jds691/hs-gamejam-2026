@@ -13,8 +13,9 @@ func remove() -> void:
 	self.visible = false
 	
 func _input(event: InputEvent) -> void:
+	# TODO: Doesn't handle magic mouse scroll wheel correctly
 	if event.device == InputEvent.DEVICE_ID_KEYBOARD or event.device == InputEvent.DEVICE_ID_MOUSE:
-		$Key.text = "F"
+		$Key.text = "<F>"
 	else:
 		# TODO: Change per device type as needed
-		$Key.text = "B"
+		$Key.text = "<B>"

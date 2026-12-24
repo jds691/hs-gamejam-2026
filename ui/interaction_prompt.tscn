@@ -16,7 +16,7 @@ uppercase = true
 
 [node name="Key" type="Label" parent="." unique_id=886033914]
 layout_mode = 2
-text = "F"
+text = "<F>"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
