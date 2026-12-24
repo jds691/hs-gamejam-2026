@@ -1,13 +1,15 @@
 [gd_scene format=4 uid="uid://uj33ak1u3i8o"]
 
 [ext_resource type="Texture2D" uid="uid://bvctwaokf1m8k" path="res://Tiles/Water.png" id="1_5fcff"]
+[ext_resource type="Script" uid="uid://mr7drgvhsvpl" path="res://scripts/rooms/room20.gd" id="1_70ceg"]
 [ext_resource type="Texture2D" uid="uid://bd3ppj8drnbin" path="res://Tiles/lava.png" id="2_crx1s"]
 [ext_resource type="Texture2D" uid="uid://m5nn464xun4p" path="res://Tiles/walls.png" id="3_70ceg"]
 [ext_resource type="Texture2D" uid="uid://jwhw2ho76wke" path="res://Tiles/Floors.png" id="4_um7k8"]
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="5_gymy2"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="6_oruhq"]
 [ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="8_5fcff"]
-[ext_resource type="Texture2D" uid="uid://cjwtc2blkgp0c" path="res://sprites/Scroll_Of_Solidification.png" id="8_scrdm"]
+[ext_resource type="Resource" uid="uid://cpm0tgnyabnq5" path="res://Items/scroll_of_solidification.tres" id="9_70ceg"]
+[ext_resource type="PackedScene" uid="uid://nh5jqhgt15db" path="res://objects/inventory/item_pickup.tscn" id="9_crx1s"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
 texture = ExtResource("1_5fcff")
@@ -193,7 +195,13 @@ sources/3 = SubResource("TileSetAtlasSource_ecvee")
 sources/4 = SubResource("TileSetAtlasSource_b585f")
 sources/5 = SubResource("TileSetAtlasSource_fyrde")
 
-[node name="Node2D" type="Node2D" unique_id=1326261354]
+[node name="Node2D" type="Node2D" unique_id=1326261354 node_paths=PackedStringArray("_tile_layers", "_archie")]
+script = ExtResource("1_70ceg")
+_room_id = &"room20"
+_tile_layers = {
+&"floor": NodePath("TileMapLayer")
+}
+_archie = NodePath("Archie")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=5873374]
 position = Vector2(6, 18)
@@ -205,10 +213,6 @@ position = Vector2(-19, 16)
 speed = 100.0
 Inv = ExtResource("6_oruhq")
 
-[node name="ScrollOfSolidification" type="Sprite2D" parent="." unique_id=636451211]
-position = Vector2(55, 59)
-texture = ExtResource("8_scrdm")
-
 [node name="Spawns" type="Node2D" parent="." unique_id=1841184855]
 
 [node name="Right" type="Node2D" parent="Spawns" unique_id=2128906657]
@@ -219,3 +223,8 @@ position = Vector2(13, -6)
 zoom = Vector2(1.5, 1.5)
 
 [node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("8_5fcff")]
+
+[node name="ScrollOfSolidification" parent="." unique_id=903919291 instance=ExtResource("9_crx1s")]
+position = Vector2(62, 58)
+item = ExtResource("9_70ceg")
+quantity = 1

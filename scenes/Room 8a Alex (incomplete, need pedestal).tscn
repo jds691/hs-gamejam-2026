@@ -7,7 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://1acwuh53bnlh" path="res://objects/player/archie.tscn" id="5_tfdmw"]
 [ext_resource type="Resource" uid="uid://blju2i6fgntb3" path="res://Inventory/player_inventory.tres" id="6_a4pin"]
 [ext_resource type="PackedScene" uid="uid://bfjt7qcgs7dyo" path="res://ui/hud.tscn" id="8_6dstc"]
-[ext_resource type="Texture2D" uid="uid://f46co7d103on" path="res://sprites/Anarchy_Book.png" id="8_30yb4"]
+[ext_resource type="PackedScene" uid="uid://nh5jqhgt15db" path="res://objects/inventory/item_pickup.tscn" id="9_6dstc"]
+[ext_resource type="Resource" uid="uid://1mkxqrsw8qnm" path="res://Items/anarchy_book.tres" id="9_t44eh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3qhyh"]
 texture = ExtResource("1_scmc2")
@@ -205,11 +206,6 @@ position = Vector2(-19, 16)
 speed = 100.0
 Inv = ExtResource("6_a4pin")
 
-[node name="AnarchyBook" type="Sprite2D" parent="." unique_id=610232957]
-position = Vector2(-70, -30)
-scale = Vector2(0.46875, 0.5)
-texture = ExtResource("8_30yb4")
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=434740063]
 position = Vector2(-3, -15)
 zoom = Vector2(1.65, 1.65)
@@ -219,3 +215,8 @@ zoom = Vector2(1.65, 1.65)
 [node name="Right" type="Node2D" parent="Spawns" unique_id=1824542436]
 
 [node name="HUD" parent="." unique_id=1139831351 instance=ExtResource("8_6dstc")]
+
+[node name="AnarchyBook" parent="." unique_id=903919291 instance=ExtResource("9_6dstc")]
+position = Vector2(-66, -38)
+item = ExtResource("9_t44eh")
+quantity = 1
