@@ -111,7 +111,7 @@ func _check_clear_condition() -> void:
 		get_tile_layer(&'floor').set_cell(Vector2i(9, 1), 4, Vector2i(12, 11))
 		
 func default_flags() -> int:
-	return 255
+	return 0
 	
 func debug_flag_names() -> Array[String]:
 	return [
