@@ -1,11 +1,13 @@
 [gd_resource type="Resource" script_class="Spell" format=3 uid="uid://c3emnk7bbslrc"]
 
 [ext_resource type="Script" uid="uid://cnvna0t05mpgj" path="res://scripts/spells/spell.gd" id="1_jf1fx"]
+[ext_resource type="Texture2D" uid="uid://bs6x2a35iwaip" path="res://sprites/brick.png" id="1_lbpx8"]
 
 [resource]
 script = ExtResource("1_jf1fx")
 element = 8
 strength = 1
+icon = ExtResource("1_lbpx8")
 cooldown = 20.0
 damage = 2.0
 range = Vector2i(1, 1)

@@ -4,12 +4,34 @@
 [ext_resource type="PackedScene" uid="uid://dpj31klxnbgph" path="res://Inventory/inventory_ui.tscn" id="1_rbyyf"]
 [ext_resource type="PackedScene" uid="uid://c6tvfshbe6oag" path="res://ui/interaction_prompt.tscn" id="2_276te"]
 [ext_resource type="PackedScene" uid="uid://b1ua735ba1frq" path="res://debug/debug_menu.tscn" id="4_7ihmi"]
+[ext_resource type="Texture2D" uid="uid://bm8aosng6706d" path="res://sprites/Fire_Obstecle.png" id="5_en2x2"]
 
-[node name="HUD" type="CanvasLayer" unique_id=1139831351]
+[node name="HUD" type="CanvasLayer" unique_id=1139831351 node_paths=PackedStringArray("spell_icon")]
 script = ExtResource("1_546lt")
+spell_icon = NodePath("PlayerStats/CurrentSpellIcon")
 
 [node name="Inventory_UI" parent="." unique_id=580366718 instance=ExtResource("1_rbyyf")]
 
 [node name="InteractionPrompt" parent="." unique_id=1247399137 instance=ExtResource("2_276te")]
 
+[node name="PlayerStats" type="MarginContainer" parent="." unique_id=1083608203]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="CurrentSpellIcon" type="TextureRect" parent="PlayerStats" unique_id=438717528]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+texture = ExtResource("5_en2x2")
+stretch_mode = 4
+
 [node name="DebugMenu" parent="." unique_id=561271141 instance=ExtResource("4_7ihmi")]
+z_index = 999

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c46rqv7k1fisb"]
 
 [ext_resource type="Script" uid="uid://djo6oxbp3p0g3" path="res://scripts/spells/water_remnant.gd" id="1_obbw5"]
-[ext_resource type="Texture2D" uid="uid://bvctwaokf1m8k" path="res://Tiles/Water.png" id="2_31i1j"]
+[ext_resource type="Texture2D" uid="uid://bkk8rakjp8msy" path="res://sprites/Puddle.png" id="2_31i1j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0p48w"]
 size = Vector2(16, 16)
@@ -15,7 +15,6 @@ metadata/_custom_type_script = "uid://irfbclmve1ty"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=910770239]
 texture = ExtResource("2_31i1j")
-region_enabled = true
 region_rect = Rect2(8.065991, 8.254993, 16, 16)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=598552805]

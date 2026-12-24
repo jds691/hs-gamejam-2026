@@ -49,17 +49,13 @@ func _input(event: InputEvent) -> void:
 			_current_spell_index = _spells.size() - 1 
 		else:
 			_current_spell_index -= 1
-		
-		print('Current spell element is: %s' % _spells[_current_spell_index].element)
-		active_spell_changed.emit(_spells[_current_spell_index].element)
+		active_spell_changed.emit(_spells[_current_spell_index])
 	elif Input.is_action_just_pressed(&'player_cycle_spell_right'):
 		if _current_spell_index == _spells.size() - 1:
 			_current_spell_index = 0
 		else:
 			_current_spell_index += 1
-		
-		print('Current spell element is: %s' % _spells[_current_spell_index].element)
-		active_spell_changed.emit(_spells[_current_spell_index].element)
+		active_spell_changed.emit(_spells[_current_spell_index])
 		
 func _process(delta: float) -> void:
 	if not Input.is_action_just_pressed(&'ui_accept'):

@@ -13,6 +13,9 @@ var element: Element
 @export
 var strength: int = 2
 
+@export
+var icon: Texture2D
+
 @export_group("Combat")
 @export
 var cooldown: float

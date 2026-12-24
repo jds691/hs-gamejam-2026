@@ -1,11 +1,13 @@
 [gd_resource type="Resource" script_class="Spell" format=3 uid="uid://5e4c7p1gv7aa"]
 
+[ext_resource type="Texture2D" uid="uid://oru6gwjn7loq" path="res://sprites/wind.png" id="1_5fhmp"]
 [ext_resource type="Script" uid="uid://cnvna0t05mpgj" path="res://scripts/spells/spell.gd" id="1_oxhfe"]
 
 [resource]
 script = ExtResource("1_oxhfe")
 element = 4
 strength = 1
+icon = ExtResource("1_5fhmp")
 cooldown = 20.0
 damage = 2.0
 range = Vector2i(3, 2)
